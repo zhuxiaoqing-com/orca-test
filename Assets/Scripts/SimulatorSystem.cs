@@ -1,0 +1,389 @@
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Runtime.InteropServices;
+using Unity.Entities;
+using Unity.Burst;
+using Unity.Collections;
+using Unity.Mathematics;
+using Unity.Transforms;
+
+//[StructLayout(LayoutKind.Auto)]
+public partial struct SimulatorSystem : ISystem
+{
+    public EntityQuery agentQuery;
+    
+    [BurstCompile]
+    public void OnCreate(ref SystemState state)
+    {
+        agentQuery = state.GetEntityQuery(ComponentType.ReadWrite<Agent>());
+    }
+
+    //[BurstCompile]
+    //[StructLayout(LayoutKind.Auto)]
+    public partial struct MoveJob : IJobEntity
+    {
+        public KDTree kdTree;
+        public float deltaTime;
+
+        public NativeList<KDTree.AgentNeighbor> neighbors;
+        public NativeList<Line> orcaLines;
+        public NativeList<Line> projLines;
+        
+        // ReSharper disable once UnusedParameter.Local
+        private void Execute(Entity entity, [EntityIndexInQuery] [SuppressMessage("ReSharper", "UnusedParameter.Local")] int entityInQueryIndex,
+            ref Agent agent, ref LocalTransform transform)
+        {
+            agent.prefVelocity = math.normalizesafe(agent.targetPos - agent.position) * agent.maxSpeed;
+            
+            float2 newVelocity;
+            //NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
+            neighbors.Clear();
+
+            ComputeNeighbors(ref agent, ref neighbors);
+
+            ComputeNewVelocity(ref agent, in neighbors, out newVelocity);
+
+            Update(ref agent, newVelocity);
+
+            transform.Position = new float3(agent.position.x, 0.0f, agent.position.y);
+
+            //neighbors.Dispose();
+        }
+
+        private void Update(ref Agent agent, float2 newVelocity)
+        {
+            agent.velocity = newVelocity;
+            agent.position += agent.velocity * deltaTime;
+        }
+
+        private void ComputeNeighbors(ref Agent agent, ref NativeList<KDTree.AgentNeighbor> neighbors)
+        {
+            if (agent.maxNeighbors > 0)
+            {
+                float rangeSq = RVOMath.sqr(agent.neighborDist);
+                kdTree.QueryNeighborsRecursive(agent, ref rangeSq, 0, ref neighbors);
+            }
+        }
+
+        private void ComputeNewVelocity(ref Agent agent, in NativeList<KDTree.AgentNeighbor> neighbors, out float2 newVelocity)
+        {
+            // NativeList<Line> orcaLines = new NativeList<Line>(Allocator.Temp);
+            orcaLines.Clear();
+            
+            // 提前避障时间的倒数
+            float invTimeHorizon = 1.0f / agent.timeHorizon;
+
+            for (int i = 0; i < neighbors.Length; ++i)
+            {
+                Agent other = neighbors[i].agent;
+                
+                // 相对位置：PB - PA
+                float2 relativePosition = other.position - agent.position;
+                // 相对速度：VB - VA = (PB - PA) / t
+                float2 relativeVelocity = agent.velocity - other.velocity;
+                // 两个Agent之间的距离的平方
+                float distSq = math.lengthsq(relativePosition);
+                // 大圆的半径：rA + rB
+                float combinedRadius = agent.radius + other.radius;
+                // 两个Agent半径和的平方
+                float combinedRadiusSq = RVOMath.sqr(combinedRadius);
+
+                Line line = new Line();
+                float2 u;
+                
+                // 两个Agent之间的距离大于两者半径的和，说明还没有碰撞
+                if (distSq > combinedRadiusSq)
+                {
+                    // 小圆圆心invTimeHorizon * relativePosition
+                    // u为小圆圆心指向当前速度位置的向量
+                    float2 w = relativeVelocity - invTimeHorizon * relativePosition;
+                    float wLengthSq = math.lengthsq(w);
+                    
+                    // w向量在（PB -PA）向量上的投影
+                    float dotProduct1 = math.dot(w, relativePosition);
+                    
+                    // dotProduct1小于0，说明w向量和（PB - PA）向量的夹角为钝角
+                    // dotProduct1 = wLength * length(PB - PA) * cos(夹角)
+                    // RVOMath.sqr(dotProduct1) > combinedRadiusSq * wLengthSq可简化为：
+                    // length(PB - PA) * cos(夹角) > combinedRadius
+                    // 以上条件都满足，也就是说在小圆弧上计算u
+                    if (dotProduct1 < 0.0f && RVOMath.sqr(dotProduct1) > combinedRadiusSq * wLengthSq)
+                    {
+                        float wLength = math.sqrt(wLengthSq);
+                        float2 unitW = w / wLength;
+                        
+                        line.direction = new float2(unitW.y, -unitW.x);
+                        u = (combinedRadius * invTimeHorizon - wLength) * unitW;
+                    }
+                    // 否则，在两条腿上计算u
+                    else
+                    {
+                        float leg = math.sqrt(distSq - combinedRadiusSq);
+                        
+                        // det利用叉积（sin值）判断在那条腿上
+                        if (RVOMath.det(relativePosition, w) > 0.0f)
+                        {
+                            /* Project on left leg. */
+                            line.direction = new float2(relativePosition.x * leg - relativePosition.y * combinedRadius, relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
+                        }
+                        else
+                        {
+                            /* Project on right leg. */
+                            line.direction = -new float2(relativePosition.x * leg + relativePosition.y * combinedRadius, -relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
+                        }
+
+                        float dotProduct2 = math.dot(relativeVelocity, line.direction);
+                        u = dotProduct2 * line.direction - relativeVelocity;
+                    }
+                }
+                // 已经碰撞
+                else
+                {
+                    float invTimestep = 1.0f / deltaTime;
+                    // 小圆圆心到当前速度的向量
+                    float2 w = relativeVelocity - invTimestep * relativePosition;
+                    
+                    float2 wLength = math.abs(w);
+                    float2 unitW = w / wLength;
+
+                    line.direction = new float2(unitW.y, -unitW.x);
+                    // u指向小圆圆周
+                    u = (combinedRadius * invTimestep - wLength) * unitW;
+                }
+
+                line.point = agent.velocity + GetAgentWeight(agent, other.weight) * u;
+                orcaLines.Add(line);
+            }
+
+            int lineFail = LinearProgram2(orcaLines, agent.maxSpeed, agent.prefVelocity, false, out newVelocity);
+            if (lineFail < orcaLines.Length)
+            {
+                linearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
+            }
+            
+            //orcaLines.Dispose();
+        }
+
+        private float GetAgentWeight(Agent agent, float otherWeight)
+        {
+            return agent.weight / (agent.weight + otherWeight);
+        }
+        
+        private bool linearProgram1(in NativeList<Line> lines, int lineNo, float radius, float2 optVelocity, bool directionOpt, ref float2 result)
+        {
+            float dotProduct = math.dot(lines[lineNo].point, lines[lineNo].direction);
+            float discriminant = RVOMath.sqr(dotProduct) + RVOMath.sqr(radius) - math.lengthsq(lines[lineNo].point);
+
+            if (discriminant < 0.0f)
+            {
+                /* Max speed circle fully invalidates line lineNo. */
+                return false;
+            }
+
+            float sqrtDiscriminant = math.sqrt(discriminant);
+            float tLeft = -dotProduct - sqrtDiscriminant;
+            float tRight = -dotProduct + sqrtDiscriminant;
+
+            for (int i = 0; i < lineNo; ++i)
+            {
+                float denominator = RVOMath.det(lines[lineNo].direction, lines[i].direction);
+                float numerator = RVOMath.det(lines[i].direction, lines[lineNo].point - lines[i].point);
+
+                if (math.abs(denominator) <= math.EPSILON)
+                {
+                    /* Lines lineNo and i are (almost) parallel. */
+                    if (numerator < 0.0f)
+                    {
+                        return false;
+                    }
+
+                    continue;
+                }
+
+                float t = numerator / denominator;
+
+                if (denominator >= 0.0f)
+                {
+                    /* Line i bounds line lineNo on the right. */
+                    tRight = math.min(tRight, t);
+                }
+                else
+                {
+                    /* Line i bounds line lineNo on the left. */
+                    tLeft = math.max(tLeft, t);
+                }
+
+                if (tLeft > tRight)
+                {
+                    return false;
+                }
+            }
+
+            if (directionOpt)
+            {
+                /* Optimize direction. */
+                if (math.dot(optVelocity, lines[lineNo].direction) > 0.0f)
+                {
+                    /* Take right extreme. */
+                    result = lines[lineNo].point + tRight * lines[lineNo].direction;
+                }
+                else
+                {
+                    /* Take left extreme. */
+                    result = lines[lineNo].point + tLeft * lines[lineNo].direction;
+                }
+            }
+            else
+            {
+                /* Optimize closest point. */
+                float t = math.dot(lines[lineNo].direction, (optVelocity - lines[lineNo].point));
+
+                if (t < tLeft)
+                {
+                    result = lines[lineNo].point + tLeft * lines[lineNo].direction;
+                }
+                else if (t > tRight)
+                {
+                    result = lines[lineNo].point + tRight * lines[lineNo].direction;
+                }
+                else
+                {
+                    result = lines[lineNo].point + t * lines[lineNo].direction;
+                }
+            }
+
+            return true;
+        }
+
+        
+        private int LinearProgram2(in NativeList<Line> lines, float radius, float2 optVelocity, bool directionOpt, out float2 result)
+        {
+            if (directionOpt)
+            {
+                result = optVelocity * radius;
+            }
+            else if (math.lengthsq(optVelocity) > RVOMath.sqr(radius))
+            {
+                result = math.normalizesafe(optVelocity) * radius;
+            }
+            else
+            {
+                result = optVelocity;
+            }
+
+            for (int i = 0; i < lines.Length; ++i)
+            {
+                Line line = lines[i];
+                if (RVOMath.det(line.direction, line.point - result) > 0.0f)
+                {
+                    float2 tempResult = result;
+                    if (!linearProgram1(in lines, i, radius, optVelocity, directionOpt, ref result))
+                    {
+                        result = tempResult;
+
+                        return i;
+                    }
+                }
+            }
+            
+            return lines.Length;
+        }
+        
+        private void linearProgram3(in NativeList<Line> lines, float agentWeight, int numObstLines, int beginLine, float radius, ref float2 result)
+        {
+            float distance = 0.0f;
+
+            for (int i = beginLine; i < lines.Length; ++i)
+            {
+                if (RVOMath.det(lines[i].direction, lines[i].point - result) > distance)
+                {
+                    /* Result does not satisfy constraint of line i. */
+                    //NativeList<Line> projLines = new NativeList<Line>(Allocator.Temp);
+                    projLines.Clear();
+                    for (int ii = 0; ii < numObstLines; ++ii)
+                    {
+                        projLines.Add(lines[ii]);
+                    }
+
+                    for (int j = numObstLines; j < i; ++j)
+                    {
+                        Line line;
+
+                        float determinant = RVOMath.det(lines[i].direction, lines[j].direction);
+
+                        if (math.abs(determinant) <= math.EPSILON)
+                        {
+                            /* Line i and line j are parallel. */
+                            if (math.dot(lines[i].direction, lines[j].direction) > 0.0f)
+                            {
+                                /* Line i and line j point in the same direction. */
+                                continue;
+                            }
+                            else
+                            {
+                                /* Line i and line j point in opposite direction. */
+                                line.point = agentWeight * (lines[i].point + lines[j].point);
+                            }
+                        }
+                        else
+                        {
+                            line.point = lines[i].point + (RVOMath.det(lines[j].direction, lines[i].point - lines[j].point) / determinant) * lines[i].direction;
+                        }
+
+                        line.direction = math.normalizesafe(lines[j].direction - lines[i].direction);
+                        projLines.Add(line);
+                    }
+
+                    float2 tempResult = result;
+                    if (LinearProgram2(in projLines, radius, new float2(-lines[i].direction.y, lines[i].direction.x), true, out result) < projLines.Length)
+                    {
+                        /*
+                         * This should in principle not happen. The result is by
+                         * definition already in the feasible region of this
+                         * linear program. If it fails, it is due to small
+                         * floating point error, and the current result is kept.
+                         */
+                        result = tempResult;
+                    }
+
+                    //projLines.Dispose();
+
+                    distance = RVOMath.det(lines[i].direction, lines[i].point - result);
+                }
+            }
+        }
+    }
+
+    //[BurstCompile]
+    public void OnUpdate(ref SystemState state)
+    {
+        NativeArray<Agent> agents = agentQuery.ToComponentDataArray<Agent>(Allocator.TempJob);
+        
+        NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(Allocator.TempJob);
+        NativeList<Line> orcaLines = new NativeList<Line>(Allocator.TempJob);
+        NativeList<Line> projLines = new NativeList<Line>(Allocator.TempJob);
+
+        KDTree kdTree = new KDTree();
+        kdTree.BuildAgentTree(agents);
+
+        state.Dependency = new MoveJob()
+        {
+            kdTree = kdTree,
+            deltaTime = SystemAPI.Time.DeltaTime,
+            
+            neighbors = neighbors,
+            orcaLines = orcaLines,
+            projLines = projLines,
+        }.Schedule(state.Dependency);
+
+        state.Dependency = agents.Dispose(state.Dependency);
+        state.Dependency = neighbors.Dispose(state.Dependency);
+        state.Dependency = orcaLines.Dispose(state.Dependency);
+        state.Dependency = projLines.Dispose(state.Dependency);
+    }
+
+    [BurstCompile]
+    public void OnDestroy(ref SystemState state)
+    {
+
+    }
+}
