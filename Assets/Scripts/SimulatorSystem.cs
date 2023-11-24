@@ -6,7 +6,7 @@ using Unity.Collections;
 using Unity.Mathematics;
 using Unity.Transforms;
 
-//[StructLayout(LayoutKind.Auto)]
+[StructLayout(LayoutKind.Auto)]
 public partial struct SimulatorSystem : ISystem
 {
     public EntityQuery agentQuery;
@@ -17,8 +17,8 @@ public partial struct SimulatorSystem : ISystem
         agentQuery = state.GetEntityQuery(ComponentType.ReadWrite<Agent>());
     }
 
-    //[BurstCompile]
-    //[StructLayout(LayoutKind.Auto)]
+    [BurstCompile]
+    [StructLayout(LayoutKind.Auto)]
     public partial struct MoveJob : IJobEntity
     {
         public KDTree kdTree;
@@ -347,7 +347,7 @@ public partial struct SimulatorSystem : ISystem
         }
     }
 
-    //[BurstCompile]
+    [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
         NativeArray<Agent> agents = agentQuery.ToComponentDataArray<Agent>(Allocator.TempJob);
@@ -359,7 +359,7 @@ public partial struct SimulatorSystem : ISystem
         {
             kdTree = kdTree,
             deltaTime = SystemAPI.Time.DeltaTime,
-        }.Schedule(state.Dependency);
+        }.ScheduleParallel(state.Dependency);
 
         state.Dependency = agents.Dispose(state.Dependency);
     }

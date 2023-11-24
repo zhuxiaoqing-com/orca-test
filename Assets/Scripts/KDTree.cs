@@ -49,11 +49,11 @@ public struct KDTree
     /// <summary>
     /// 本帧的所有代理
     /// </summary>
-    public NativeArray<Agent> agents;
+    [ReadOnly] public NativeArray<Agent> agents;
     /// <summary>
     /// KDTree的所有节点
     /// </summary>
-    private NativeArray<AgentTreeNode> agentTree;
+    [ReadOnly] private NativeArray<AgentTreeNode> agentTree;
 
     public void BuildAgentTree(ref NativeArray<Agent> agentsThisFrame)
     {
