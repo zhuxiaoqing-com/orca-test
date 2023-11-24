@@ -156,8 +156,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &49629863
@@ -258,8 +258,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &100370975
@@ -360,8 +360,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &248695236
@@ -462,8 +462,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &391455776
@@ -564,8 +564,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &474705295
@@ -666,8 +666,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &500136075
@@ -768,8 +768,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &572625346
@@ -870,8 +870,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &592893032
@@ -972,8 +972,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &616706172
@@ -1074,8 +1074,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &669370058
@@ -1176,8 +1176,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &688830259
@@ -1278,8 +1278,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &717246028
@@ -1448,8 +1448,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &791426800
@@ -1550,8 +1550,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &835548521
@@ -1652,8 +1652,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &842070816
@@ -1754,8 +1754,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &892461113
@@ -1856,8 +1856,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &927041196
@@ -1958,8 +1958,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1110432944
@@ -2060,8 +2060,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1154512306
@@ -2162,8 +2162,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1181674344
@@ -2264,8 +2264,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1184674390
@@ -2366,8 +2366,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1232059834
@@ -2468,8 +2468,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1239627520
@@ -2570,8 +2570,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1285951553
@@ -2672,8 +2672,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1305207562
@@ -2774,8 +2774,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1343509746
@@ -2876,8 +2876,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1415436846
@@ -2978,8 +2978,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1541783144
@@ -3080,8 +3080,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1565219591
@@ -3182,8 +3182,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1592440226
@@ -3284,8 +3284,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1696272152
@@ -3386,8 +3386,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1744658798
@@ -3488,8 +3488,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1754706875
@@ -3590,8 +3590,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1811343595
@@ -3692,8 +3692,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1907339395
@@ -3794,8 +3794,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1908251455
@@ -3896,8 +3896,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1941078639
@@ -3998,8 +3998,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1986161069
@@ -4100,8 +4100,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &1991066072
@@ -4202,8 +4202,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &2020069761
@@ -4304,8 +4304,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &2031371298
@@ -4406,8 +4406,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &2090057534
@@ -4508,8 +4508,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   weight: 0.5
-  maxNeighbors: 50
-  neighborDist: 5
+  maxNeighbors: 8
+  neighborDist: 3
   timeHorizon: 1
   speed: 1
 --- !u!23 &2125372073
