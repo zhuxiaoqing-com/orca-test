@@ -55,7 +55,7 @@ public struct KDTree
     /// </summary>
     private NativeArray<AgentTreeNode> agentTree;
 
-    public void BuildAgentTree(NativeArray<Agent> agentsThisFrame)
+    public void BuildAgentTree(ref NativeArray<Agent> agentsThisFrame)
     {
         agents = agentsThisFrame;
         int treeLength = 2 * agents.Length;
@@ -64,6 +64,7 @@ public struct KDTree
         if (agents.Length != 0)
         {
             BuildAgentTreeRecursive(0, agents.Length, 0);
+            agentsThisFrame.CopyFrom(agents);
         }
     }
 
@@ -77,9 +78,9 @@ public struct KDTree
         for (int i = begin + 1; i < end; ++i)
         {
             treeNode.maxX = math.max(treeNode.maxX, agents[i].position.x);
-            treeNode.minX = math.max(treeNode.minX, agents[i].position.x);
+            treeNode.minX = math.min(treeNode.minX, agents[i].position.x);
             treeNode.maxY = math.max(treeNode.maxY, agents[i].position.y);
-            treeNode.minY = math.max(treeNode.minY, agents[i].position.y);
+            treeNode.minY = math.min(treeNode.minY, agents[i].position.y);
         }
 
         if (end - begin > MAX_LEAF_SIZE)
@@ -136,6 +137,10 @@ public struct KDTree
             
             BuildAgentTreeRecursive(begin, left, treeNode.left);
             BuildAgentTreeRecursive(left, end, treeNode.right);
+        }
+        else
+        {
+            agentTree[node] = treeNode;
         }
     }
 

@@ -23,10 +23,6 @@ public partial struct SimulatorSystem : ISystem
     {
         public KDTree kdTree;
         public float deltaTime;
-
-        public NativeList<KDTree.AgentNeighbor> neighbors;
-        public NativeList<Line> orcaLines;
-        public NativeList<Line> projLines;
         
         // ReSharper disable once UnusedParameter.Local
         private void Execute(Entity entity, [EntityIndexInQuery] [SuppressMessage("ReSharper", "UnusedParameter.Local")] int entityInQueryIndex,
@@ -35,7 +31,7 @@ public partial struct SimulatorSystem : ISystem
             agent.prefVelocity = math.normalizesafe(agent.targetPos - agent.position) * agent.maxSpeed;
             
             float2 newVelocity;
-            //NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
+            NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
             neighbors.Clear();
 
             ComputeNeighbors(ref agent, ref neighbors);
@@ -46,7 +42,7 @@ public partial struct SimulatorSystem : ISystem
 
             transform.Position = new float3(agent.position.x, 0.0f, agent.position.y);
 
-            //neighbors.Dispose();
+            neighbors.Dispose();
         }
 
         private void Update(ref Agent agent, float2 newVelocity)
@@ -66,8 +62,7 @@ public partial struct SimulatorSystem : ISystem
 
         private void ComputeNewVelocity(ref Agent agent, in NativeList<KDTree.AgentNeighbor> neighbors, out float2 newVelocity)
         {
-            // NativeList<Line> orcaLines = new NativeList<Line>(Allocator.Temp);
-            orcaLines.Clear();
+            NativeList<Line> orcaLines = new NativeList<Line>(Allocator.Temp);
             
             // 提前避障时间的倒数
             float invTimeHorizon = 1.0f / agent.timeHorizon;
@@ -142,7 +137,7 @@ public partial struct SimulatorSystem : ISystem
                     // 小圆圆心到当前速度的向量
                     float2 w = relativeVelocity - invTimestep * relativePosition;
                     
-                    float2 wLength = math.abs(w);
+                    float wLength = math.length(w);
                     float2 unitW = w / wLength;
 
                     line.direction = new float2(unitW.y, -unitW.x);
@@ -160,7 +155,7 @@ public partial struct SimulatorSystem : ISystem
                 linearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
             }
             
-            //orcaLines.Dispose();
+            orcaLines.Dispose();
         }
 
         private float GetAgentWeight(Agent agent, float otherWeight)
@@ -188,7 +183,7 @@ public partial struct SimulatorSystem : ISystem
                 float denominator = RVOMath.det(lines[lineNo].direction, lines[i].direction);
                 float numerator = RVOMath.det(lines[i].direction, lines[lineNo].point - lines[i].point);
 
-                if (math.abs(denominator) <= math.EPSILON)
+                if (math.length(denominator) <= math.EPSILON)
                 {
                     /* Lines lineNo and i are (almost) parallel. */
                     if (numerator < 0.0f)
@@ -297,8 +292,7 @@ public partial struct SimulatorSystem : ISystem
                 if (RVOMath.det(lines[i].direction, lines[i].point - result) > distance)
                 {
                     /* Result does not satisfy constraint of line i. */
-                    //NativeList<Line> projLines = new NativeList<Line>(Allocator.Temp);
-                    projLines.Clear();
+                    NativeList<Line> projLines = new NativeList<Line>(Allocator.Temp);
                     for (int ii = 0; ii < numObstLines; ++ii)
                     {
                         projLines.Add(lines[ii]);
@@ -310,7 +304,7 @@ public partial struct SimulatorSystem : ISystem
 
                         float determinant = RVOMath.det(lines[i].direction, lines[j].direction);
 
-                        if (math.abs(determinant) <= math.EPSILON)
+                        if (math.length(determinant) <= math.EPSILON)
                         {
                             /* Line i and line j are parallel. */
                             if (math.dot(lines[i].direction, lines[j].direction) > 0.0f)
@@ -345,7 +339,7 @@ public partial struct SimulatorSystem : ISystem
                         result = tempResult;
                     }
 
-                    //projLines.Dispose();
+                    projLines.Dispose();
 
                     distance = RVOMath.det(lines[i].direction, lines[i].point - result);
                 }
@@ -357,28 +351,17 @@ public partial struct SimulatorSystem : ISystem
     public void OnUpdate(ref SystemState state)
     {
         NativeArray<Agent> agents = agentQuery.ToComponentDataArray<Agent>(Allocator.TempJob);
-        
-        NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(Allocator.TempJob);
-        NativeList<Line> orcaLines = new NativeList<Line>(Allocator.TempJob);
-        NativeList<Line> projLines = new NativeList<Line>(Allocator.TempJob);
 
         KDTree kdTree = new KDTree();
-        kdTree.BuildAgentTree(agents);
+        kdTree.BuildAgentTree(ref agents);
 
         state.Dependency = new MoveJob()
         {
             kdTree = kdTree,
             deltaTime = SystemAPI.Time.DeltaTime,
-            
-            neighbors = neighbors,
-            orcaLines = orcaLines,
-            projLines = projLines,
         }.Schedule(state.Dependency);
 
         state.Dependency = agents.Dispose(state.Dependency);
-        state.Dependency = neighbors.Dispose(state.Dependency);
-        state.Dependency = orcaLines.Dispose(state.Dependency);
-        state.Dependency = projLines.Dispose(state.Dependency);
     }
 
     [BurstCompile]
