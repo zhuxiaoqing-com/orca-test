@@ -29,6 +29,11 @@ public partial struct SimulatorSystem : ISystem
             ref Agent agent, ref LocalTransform transform)
         {
             agent.prefVelocity = math.normalizesafe(agent.targetPos - agent.position) * agent.maxSpeed;
+            float prefDistSq = math.lengthsq(agent.targetPos - agent.position);
+            if (prefDistSq < RVOMath.sqr(agent.radius * 0.5f))
+            {
+                agent.prefVelocity = float2.zero;
+            }
             
             float2 newVelocity;
             NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
