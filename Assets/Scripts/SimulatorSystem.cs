@@ -93,7 +93,7 @@ public partial struct SimulatorSystem : ISystem
                     float2 w = relativeVelocity - invTimeHorizon * relativePosition;
                     float wLengthSq = math.lengthsq(w);
                     
-                    // w向量在（PB -PA）向量上的投影
+                    // w向量在（PB - PA）向量上的投影
                     float dotProduct1 = math.dot(w, relativePosition);
                     
                     // dotProduct1小于0，说明w向量和（PB - PA）向量的夹角为钝角
@@ -117,16 +117,20 @@ public partial struct SimulatorSystem : ISystem
                         // det利用叉积（sin值）判断在那条腿上
                         if (RVOMath.det(relativePosition, w) > 0.0f)
                         {
-                            /* Project on left leg. */
+                            /* 向量（PB - PA）到左腿的投影向量 */
+                            // 计算leg和大圆的切点，这个切点到原点的方向即为ORCA line的方向
                             line.direction = new float2(relativePosition.x * leg - relativePosition.y * combinedRadius, relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
                         }
                         else
                         {
-                            /* Project on right leg. */
+                            /* 向量（PB - PA）到右腿的投影向量 */
+                            // 计算leg和大圆的切点，这个切点到原点的方向的逆方向即为ORCA line的方向
                             line.direction = -new float2(relativePosition.x * leg + relativePosition.y * combinedRadius, -relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
                         }
-
+                        
+                        // dotProduct2是相对速度点到腿上的投影长度
                         float dotProduct2 = math.dot(relativeVelocity, line.direction);
+                        // 相对速度点到腿上的投影向量，减去相对速度向量，就得到了u
                         u = dotProduct2 * line.direction - relativeVelocity;
                     }
                 }
@@ -144,7 +148,7 @@ public partial struct SimulatorSystem : ISystem
                     // u指向小圆圆周
                     u = (combinedRadius * invTimestep - wLength) * unitW;
                 }
-
+                
                 line.point = agent.velocity + GetAgentWeight(agent, other.weight) * u;
                 orcaLines.Add(line);
             }
@@ -152,7 +156,7 @@ public partial struct SimulatorSystem : ISystem
             int lineFail = LinearProgram2(orcaLines, agent.maxSpeed, agent.prefVelocity, false, out newVelocity);
             if (lineFail < orcaLines.Length)
             {
-                linearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
+                LinearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
             }
             
             orcaLines.Dispose();
@@ -163,9 +167,12 @@ public partial struct SimulatorSystem : ISystem
             return agent.weight / (agent.weight + otherWeight);
         }
         
-        private bool linearProgram1(in NativeList<Line> lines, int lineNo, float radius, float2 optVelocity, bool directionOpt, ref float2 result)
+        private bool LinearProgram1(in NativeList<Line> lines, int lineNo, float radius, float2 optVelocity, bool directionOpt, ref float2 result)
         {
+            // 设速度空间原点O到line的垂足为B，则dot(point, direction)算出的投影长度就是point到B的长度。
             float dotProduct = math.dot(lines[lineNo].point, lines[lineNo].direction);
+            // 如果discriminant小于0，则说明radius小于向量OB的长度，则说明在lineNo这条线内找不到合适的Velocity
+            // discriminant也就是垂足到radius交点的距离的平方
             float discriminant = RVOMath.sqr(dotProduct) + RVOMath.sqr(radius) - math.lengthsq(lines[lineNo].point);
 
             if (discriminant < 0.0f)
@@ -175,17 +182,21 @@ public partial struct SimulatorSystem : ISystem
             }
 
             float sqrtDiscriminant = math.sqrt(discriminant);
+            // Vnew左交点到line.point的距离
             float tLeft = -dotProduct - sqrtDiscriminant;
+            // Vnew右交点到line.point的距离
             float tRight = -dotProduct + sqrtDiscriminant;
 
             for (int i = 0; i < lineNo; ++i)
             {
+                // direction是单位向量，长度为1
                 float denominator = RVOMath.det(lines[lineNo].direction, lines[i].direction);
+                // direction是单位向量，长度为1；lines[lineNo].point - lines[i].point长度不为1
                 float numerator = RVOMath.det(lines[i].direction, lines[lineNo].point - lines[i].point);
 
                 if (math.length(denominator) <= math.EPSILON)
                 {
-                    /* Lines lineNo and i are (almost) parallel. */
+                    /* lines[i]和lines[lineNo]几乎平行 */
                     if (numerator < 0.0f)
                     {
                         return false;
@@ -193,17 +204,18 @@ public partial struct SimulatorSystem : ISystem
 
                     continue;
                 }
-
+                
+                // 因为direction是单位向量长度为1，且根据相似三角形原理，t就是两条line的交点到lines[lineNo].point的距离
                 float t = numerator / denominator;
-
+                
                 if (denominator >= 0.0f)
                 {
-                    /* Line i bounds line lineNo on the right. */
+                    /* 如果lines[i]在lines[lineNo]的右边 */
                     tRight = math.min(tRight, t);
                 }
                 else
                 {
-                    /* Line i bounds line lineNo on the left. */
+                    /* 如果lines[i]在lines[lineNo]的左边 */
                     tLeft = math.max(tLeft, t);
                 }
 
@@ -212,7 +224,8 @@ public partial struct SimulatorSystem : ISystem
                     return false;
                 }
             }
-
+            
+            // LinearProgram3调用进来的话，directionOpt为true
             if (directionOpt)
             {
                 /* Optimize direction. */
@@ -252,12 +265,16 @@ public partial struct SimulatorSystem : ISystem
         
         private int LinearProgram2(in NativeList<Line> lines, float radius, float2 optVelocity, bool directionOpt, out float2 result)
         {
+            // 在LinearProgram3里面，如果要直接使用预期速度的话
             if (directionOpt)
             {
+                // 直接赋值预期速度
                 result = optVelocity * radius;
             }
+            // 如果预期速度超过最大速度
             else if (math.lengthsq(optVelocity) > RVOMath.sqr(radius))
             {
+                // 限制预期速度大小不能超过最大速度
                 result = math.normalizesafe(optVelocity) * radius;
             }
             else
@@ -268,10 +285,11 @@ public partial struct SimulatorSystem : ISystem
             for (int i = 0; i < lines.Length; ++i)
             {
                 Line line = lines[i];
+                // 当前Vopt在line的右边
                 if (RVOMath.det(line.direction, line.point - result) > 0.0f)
                 {
                     float2 tempResult = result;
-                    if (!linearProgram1(in lines, i, radius, optVelocity, directionOpt, ref result))
+                    if (!LinearProgram1(in lines, i, radius, optVelocity, directionOpt, ref result))
                     {
                         result = tempResult;
 
@@ -283,7 +301,7 @@ public partial struct SimulatorSystem : ISystem
             return lines.Length;
         }
         
-        private void linearProgram3(in NativeList<Line> lines, float agentWeight, int numObstLines, int beginLine, float radius, ref float2 result)
+        private void LinearProgram3(in NativeList<Line> lines, float agentWeight, int numObstLines, int beginLine, float radius, ref float2 result)
         {
             float distance = 0.0f;
 
@@ -320,9 +338,11 @@ public partial struct SimulatorSystem : ISystem
                         }
                         else
                         {
+                            // 两条line的交点
                             line.point = lines[i].point + (RVOMath.det(lines[j].direction, lines[i].point - lines[j].point) / determinant) * lines[i].direction;
                         }
-
+                        
+                        // 角平分线方向
                         line.direction = math.normalizesafe(lines[j].direction - lines[i].direction);
                         projLines.Add(line);
                     }
