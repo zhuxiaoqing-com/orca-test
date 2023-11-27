@@ -5,11 +5,17 @@ using UnityEngine;
 
 public class AgentAuthoringAuthoring : MonoBehaviour
 {
+    [Header("避障半径")]
     public float radius;
+    [Header("避障责任权重")]
     public float weight;
+    [Header("KDTree查找的最大邻接Agent数量")]
     public int maxNeighbors;
+    [Header("KDTree查找邻接Agent时候的最大检测距离")]
     public float neighborDist;
+    [Header("检测避障的时间")]
     public float timeHorizon;
+    [Header("预期移动速率")]
     public float speed;
         
     private class AgentAuthoringBaker : Baker<AgentAuthoringAuthoring>

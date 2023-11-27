@@ -34,10 +34,19 @@ public struct KDTree
 
         #endregion
     }
-
+    
+    /// <summary>
+    /// 查找临近Agent时候的临近Agent信息
+    /// </summary>
     public struct AgentNeighbor
     {
+        /// <summary>
+        /// 临近Agent组件
+        /// </summary>
         public Agent agent;
+        /// <summary>
+        /// 临近Agent距离当前Agent的距离
+        /// </summary>
         public float distanceSq;
     }
     

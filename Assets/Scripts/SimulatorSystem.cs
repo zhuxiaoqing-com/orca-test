@@ -24,10 +24,14 @@ public partial struct SimulatorSystem : ISystem
         public KDTree kdTree;
         public float deltaTime;
         
+        /// <summary>
+        /// 遍历每一个Agent，并更新位置
+        /// </summary>
         // ReSharper disable once UnusedParameter.Local
         private void Execute(Entity entity, [EntityIndexInQuery] [SuppressMessage("ReSharper", "UnusedParameter.Local")] int entityInQueryIndex,
             ref Agent agent, ref LocalTransform transform)
         {
+            // 2. 计算预期速度
             agent.prefVelocity = math.normalizesafe(agent.targetPos - agent.position) * agent.maxSpeed;
             float prefDistSq = math.lengthsq(agent.targetPos - agent.position);
             if (prefDistSq < RVOMath.sqr(agent.radius * 0.5f))
@@ -38,13 +42,15 @@ public partial struct SimulatorSystem : ISystem
             float2 newVelocity;
             NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
             neighbors.Clear();
-
+            
+            // 3. 从KDTree里查找附近的圆
             ComputeNeighbors(ref agent, ref neighbors);
-
+            
+            // 4. 计算新的移动速度
             ComputeNewVelocity(ref agent, in neighbors, out newVelocity);
-
+            
+            // 5. 根据新的移动速度，更新位置
             Update(ref agent, newVelocity);
-
             transform.Position = new float3(agent.position.x, 0.0f, agent.position.y);
 
             neighbors.Dispose();
@@ -378,6 +384,7 @@ public partial struct SimulatorSystem : ISystem
         NativeArray<Agent> agents = agentQuery.ToComponentDataArray<Agent>(Allocator.TempJob);
 
         KDTree kdTree = new KDTree();
+        // 1. 构建KDTree
         kdTree.BuildAgentTree(ref agents);
 
         state.Dependency = new MoveJob()
