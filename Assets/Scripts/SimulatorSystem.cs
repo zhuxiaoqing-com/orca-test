@@ -82,9 +82,9 @@ public partial struct SimulatorSystem : ISystem
             {
                 Agent other = neighbors[i].agent;
                 
-                // 相对位置：PB - PA
+                // 相对位置：pB - pA
                 float2 relativePosition = other.position - agent.position;
-                // 相对速度：VB - VA = (PB - PA) / t
+                // 相对速度：vA - vB = (pA - pB) / τ
                 float2 relativeVelocity = agent.velocity - other.velocity;
                 // 两个Agent之间的距离的平方
                 float distSq = math.lengthsq(relativePosition);
@@ -104,13 +104,13 @@ public partial struct SimulatorSystem : ISystem
                     float2 w = relativeVelocity - invTimeHorizon * relativePosition;
                     float wLengthSq = math.lengthsq(w);
                     
-                    // w向量在（PB - PA）向量上的投影
+                    // w向量在relativePosition向量上的投影
                     float dotProduct1 = math.dot(w, relativePosition);
                     
-                    // dotProduct1小于0，说明w向量和（PB - PA）向量的夹角为钝角
-                    // dotProduct1 = wLength * length(PB - PA) * cos(夹角)
+                    // dotProduct1小于0，说明w向量和relativePosition向量的夹角为钝角
+                    // dotProduct1 = wLength * length(relativePosition) * cos(夹角)
                     // RVOMath.sqr(dotProduct1) > combinedRadiusSq * wLengthSq可简化为：
-                    // length(PB - PA) * cos(夹角) > combinedRadius
+                    // length(relativePosition) * cos(夹角) > combinedRadius
                     // 以上条件都满足，也就是说在小圆弧上计算u
                     if (dotProduct1 < 0.0f && RVOMath.sqr(dotProduct1) > combinedRadiusSq * wLengthSq)
                     {
@@ -123,18 +123,19 @@ public partial struct SimulatorSystem : ISystem
                     // 否则，在两条腿上计算u
                     else
                     {
+                        // 根据勾股定理，求得腿长
                         float leg = math.sqrt(distSq - combinedRadiusSq);
                         
-                        // det利用叉积（sin值）判断在那条腿上
+                        // det利用叉积（sin值）判断在哪条腿上
                         if (RVOMath.det(relativePosition, w) > 0.0f)
                         {
-                            /* 向量（PB - PA）到左腿的投影向量 */
+                            /* 向量（pB - pA）到左腿的投影向量 */
                             // 计算leg和大圆的切点，这个切点到原点的方向即为ORCA line的方向
                             line.direction = new float2(relativePosition.x * leg - relativePosition.y * combinedRadius, relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
                         }
                         else
                         {
-                            /* 向量（PB - PA）到右腿的投影向量 */
+                            /* 向量（pB - pA）到右腿的投影向量 */
                             // 计算leg和大圆的切点，这个切点到原点的方向的逆方向即为ORCA line的方向
                             line.direction = -new float2(relativePosition.x * leg + relativePosition.y * combinedRadius, -relativePosition.x * combinedRadius + relativePosition.y * leg) / distSq;
                         }
@@ -163,10 +164,12 @@ public partial struct SimulatorSystem : ISystem
                 line.point = agent.velocity + GetAgentWeight(agent, other.weight) * u;
                 orcaLines.Add(line);
             }
-
+            
+            // 通过线性规划找到ORCA半平面的交集
             int lineFail = LinearProgram2(orcaLines, agent.maxSpeed, agent.prefVelocity, false, out newVelocity);
             if (lineFail < orcaLines.Length)
             {
+                // 找不交集的情况下，使用3D线性规划计算
                 LinearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
             }
             

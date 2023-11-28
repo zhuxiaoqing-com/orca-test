@@ -43,7 +43,7 @@ public struct Agent : IComponentData
     public float neighborDist;
     
     /// <summary>
-    /// 检测避障的时间（可以大于帧间隔deltaTime，表示要提前避障）
+    /// 提前避障的时间（可以大于帧间隔deltaTime，表示要提前避障）
     /// </summary>
     public float timeHorizon;
     
