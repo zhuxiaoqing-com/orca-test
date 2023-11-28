@@ -273,7 +273,15 @@ public partial struct SimulatorSystem : ISystem
             return true;
         }
 
-        
+        /// <summary>
+        /// 通过调用LinearProgram1线性规划，计算出Agent实际的移动速度
+        /// </summary>
+        /// <param name="lines">所有ORCA</param>
+        /// <param name="radius">当前Agent的半径</param>
+        /// <param name="optVelocity">当前Agent的期望移动速度</param>
+        /// <param name="directionOpt">这个值通常是false，只有被LinearProgram3调用时候才为true</param>
+        /// <param name="result">Agent实际的移动速度。如果某一条line在执行LinearProgram1的时候失败，则返回上次计算成功的速度点</param>
+        /// <returns>如果计算成功，返回lines.Length；如果每一条line在执行LinearProgram1的时候失败，则返回失败的索引</returns>
         private int LinearProgram2(in NativeList<Line> lines, float radius, float2 optVelocity, bool directionOpt, out float2 result)
         {
             // 在LinearProgram3里面，如果要直接使用预期速度的话
@@ -300,6 +308,7 @@ public partial struct SimulatorSystem : ISystem
                 if (RVOMath.det(line.direction, line.point - result) > 0.0f)
                 {
                     float2 tempResult = result;
+                    // 调用LinearProgram1计算实际移动速度
                     if (!LinearProgram1(in lines, i, radius, optVelocity, directionOpt, ref result))
                     {
                         result = tempResult;
@@ -315,18 +324,21 @@ public partial struct SimulatorSystem : ISystem
         private void LinearProgram3(in NativeList<Line> lines, float agentWeight, int numObstLines, int beginLine, float radius, ref float2 result)
         {
             float distance = 0.0f;
-
+            
+            // 从上次失败的line开始往后遍历
             for (int i = beginLine; i < lines.Length; ++i)
             {
+                // 如果result在line[i]的左侧distance远的区域以外，说明line[i]对最终的交集有影响
                 if (RVOMath.det(lines[i].direction, lines[i].point - result) > distance)
                 {
-                    /* Result does not satisfy constraint of line i. */
+                    /* result并不能满足line[i]的约束 */
                     NativeList<Line> projLines = new NativeList<Line>(Allocator.Temp);
                     for (int ii = 0; ii < numObstLines; ++ii)
                     {
                         projLines.Add(lines[ii]);
                     }
-
+                    
+                    // 遍历line[i]之前的所有line
                     for (int j = numObstLines; j < i; ++j)
                     {
                         Line line;
@@ -335,15 +347,15 @@ public partial struct SimulatorSystem : ISystem
 
                         if (math.length(determinant) <= math.EPSILON)
                         {
-                            /* Line i and line j are parallel. */
+                            /* Lin[i]和line[j]平行 */
                             if (math.dot(lines[i].direction, lines[j].direction) > 0.0f)
                             {
-                                /* Line i and line j point in the same direction. */
+                                /* Lin[i]和line[j]指向同一个方向 */
                                 continue;
                             }
                             else
                             {
-                                /* Line i and line j point in opposite direction. */
+                                /* Lin[i]和line[j]指向相反的方向 */
                                 line.point = agentWeight * (lines[i].point + lines[j].point);
                             }
                         }
@@ -394,6 +406,8 @@ public partial struct SimulatorSystem : ISystem
         }.ScheduleParallel(state.Dependency);
 
         state.Dependency = agents.Dispose(state.Dependency);
+
+        state.Dependency = kdTree.Dispose(state.Dependency);
     }
 
     [BurstCompile]

@@ -1,4 +1,5 @@
 ﻿using Unity.Collections;
+using Unity.Jobs;
 using Unity.Mathematics;
 
 public struct KDTree
@@ -73,8 +74,12 @@ public struct KDTree
         if (agents.Length != 0)
         {
             BuildAgentTreeRecursive(0, agents.Length, 0);
-            agentsThisFrame.CopyFrom(agents);
         }
+    }
+
+    public JobHandle Dispose(JobHandle jobHandle)
+    {
+        return agentTree.Dispose(jobHandle);
     }
 
     private void BuildAgentTreeRecursive(int begin, int end, int node)
