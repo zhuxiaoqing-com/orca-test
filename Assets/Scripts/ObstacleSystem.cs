@@ -3,9 +3,17 @@ using Unity.Collections;
 using Unity.Entities;
 using Unity.Mathematics;
 
+public struct ObstacleTreeNode
+{
+    public int obstacleIndex;
+    public int left;
+    public int right;
+}
+
 public struct ObstacleCollection : IComponentData
 {
     public NativeList<Obstacle> obstacles;
+    public NativeList<ObstacleTreeNode> obstacleTree;
     public bool updateObstacleKDTree;
 }
 
@@ -16,7 +24,9 @@ public partial struct ObstacleSystem : ISystem
     {
         state.EntityManager.AddComponentData(state.SystemHandle, new ObstacleCollection()
         {
-            obstacles = new NativeList<Obstacle>(Allocator.Persistent)
+            obstacles = new NativeList<Obstacle>(Allocator.Persistent),
+            obstacleTree = new NativeList<ObstacleTreeNode>(),
+            updateObstacleKDTree = false
         });
     }
 
@@ -103,7 +113,74 @@ public partial struct ObstacleSystem : ISystem
             }
         }
         
-        
+        BuildObstacleTreeRecursive(ref obstaclesList, ref obstacleCollection.obstacleTree);
+    }
+    
+    private void BuildObstacleTreeRecursive(ref NativeList<Obstacle> obstacles, ref NativeList<ObstacleTreeNode> obstacleTree)
+    {
+        if (obstacles.Length == 0)
+        {
+            return;
+        }
+
+        ObstacleTreeNode node = new ObstacleTreeNode();
+
+        int optimalSplit = 0;
+        int minLeft = obstacles.Length;
+        int minRight = obstacles.Length;
+
+        for (int i = 0; i < obstacles.Length; ++i)
+        {
+            int leftSize = 0;
+            int rightSize = 0;
+
+            Obstacle obstacleI1 = obstacles[i];
+            Obstacle obstacleI2 = obstacles[obstacleI1.nextIndex];
+
+            for (int j = 0; j < obstacles.Length; ++j)
+            {
+                if (i == j)
+                {
+                    continue;
+                }
+
+                Obstacle obstacleJ1 = obstacles[j];
+                Obstacle obstacleJ2 = obstacles[obstacleJ1.nextIndex];
+
+                float j1LeftOfI = RVOMath.leftOf(obstacleI1.point, obstacleI2.point, obstacleJ1.point);
+                float j2LeftOfI = RVOMath.leftOf(obstacleI1.point, obstacleI2.point, obstacleJ2.point);
+
+                if (j1LeftOfI >= -math.EPSILON && j2LeftOfI >= -math.EPSILON)
+                {
+                    ++leftSize;
+                }
+                else if (j1LeftOfI <= math.EPSILON && j2LeftOfI <= math.EPSILON)
+                {
+                    ++rightSize;
+                }
+                else
+                {
+                    ++leftSize;
+                    ++rightSize;
+                }
+
+                if (new FloatPair(math.max(leftSize, rightSize), math.min(leftSize, rightSize))
+                    >=
+                    new FloatPair(math.max(minLeft, minRight), math.min(minLeft, minRight)))
+                {
+                    break;
+                }
+            }
+
+            if (new FloatPair(math.max(leftSize, rightSize), math.min(leftSize, rightSize))
+                <
+                new FloatPair(math.max(minLeft, minRight), math.min(minLeft, minRight)))
+            {
+                minLeft = leftSize;
+                minRight = rightSize;
+                optimalSplit = i;
+            }
+        }
     }
 
     [BurstCompile]
