@@ -14,6 +14,10 @@ public partial class DebugGameObjectSystem : SystemBase
         {
             return;
         }
+        if (!DebugGameObjectMgr.Instance.enable)
+        {
+            return;
+        }
         foreach (var (agent, transform) in SystemAPI.Query<RefRO<Agent>, RefRO<LocalTransform>>())
         {
             if (!DebugGameObjectMgr.Instance.debugGameObjectMap.TryGetValue(agent.ValueRO.id, out DebugGameObject debugGameObject))

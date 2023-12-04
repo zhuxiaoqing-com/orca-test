@@ -7,6 +7,8 @@ using UnityEngine.Serialization;
 public class DebugGameObjectMgr : MonoBehaviour
 {
     public DebugGameObject templateObj;
+
+    public bool enable = true;
     
     public Dictionary<int, DebugGameObject> debugGameObjectMap = new Dictionary<int, DebugGameObject>();
 
@@ -16,6 +18,15 @@ public class DebugGameObjectMgr : MonoBehaviour
     private void Awake()
     {
         instance = this;
+
+        if (new FloatPair(5, 4) > new FloatPair(4, 5))
+        {
+            Debug.LogError("YES");
+        }
+        else
+        {
+            Debug.LogError("NO");
+        }
     }
 
     private void OnDestroy()
