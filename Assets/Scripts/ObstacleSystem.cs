@@ -112,39 +112,49 @@ public partial struct ObstacleSystem : ISystem
                 obstaclesList.Add(obstacle);
             }
         }
-        
-        BuildObstacleTreeRecursive(ref obstaclesList, ref obstacleCollection.obstacleTree);
+
+        NativeList<int> obstaclesIndices = new NativeList<int>(obstaclesList.Length, Allocator.Temp);
+        for (int i = 0; i < obstaclesList.Length; ++i)
+        {
+            obstaclesIndices.Add(i);
+        }
+        BuildObstacleTreeRecursive(ref obstaclesList, ref obstacleCollection.obstacleTree, in obstaclesIndices);
+        obstaclesIndices.Dispose();
     }
     
-    private void BuildObstacleTreeRecursive(ref NativeList<Obstacle> obstacles, ref NativeList<ObstacleTreeNode> obstacleTree)
+    private int BuildObstacleTreeRecursive(ref NativeList<Obstacle> obstacles, ref NativeList<ObstacleTreeNode> obstacleTree, in NativeList<int> obstaclesIndices)
     {
-        if (obstacles.Length == 0)
+        if (obstaclesIndices.Length == 0)
         {
-            return;
+            return -1;
         }
 
         ObstacleTreeNode node = new ObstacleTreeNode();
 
         int optimalSplit = 0;
-        int minLeft = obstacles.Length;
-        int minRight = obstacles.Length;
+        int minLeft = obstaclesIndices.Length;
+        int minRight = obstaclesIndices.Length;
 
-        for (int i = 0; i < obstacles.Length; ++i)
+        for (int i = 0; i < obstaclesIndices.Length; ++i)
         {
             int leftSize = 0;
             int rightSize = 0;
 
-            Obstacle obstacleI1 = obstacles[i];
+            int indexI = obstaclesIndices[i];
+
+            Obstacle obstacleI1 = obstacles[indexI];
             Obstacle obstacleI2 = obstacles[obstacleI1.nextIndex];
 
-            for (int j = 0; j < obstacles.Length; ++j)
+            for (int j = 0; j < obstaclesIndices.Length; ++j)
             {
                 if (i == j)
                 {
                     continue;
                 }
 
-                Obstacle obstacleJ1 = obstacles[j];
+                int indexJ = obstaclesIndices[j];
+
+                Obstacle obstacleJ1 = obstacles[indexJ];
                 Obstacle obstacleJ2 = obstacles[obstacleJ1.nextIndex];
 
                 float j1LeftOfI = RVOMath.leftOf(obstacleI1.point, obstacleI2.point, obstacleJ1.point);
@@ -180,6 +190,100 @@ public partial struct ObstacleSystem : ISystem
                 minRight = rightSize;
                 optimalSplit = i;
             }
+        }
+
+        {
+            NativeList<int> leftObstacles = new NativeList<int>(Allocator.Temp);
+            for (int n = 0; n < minLeft; ++n)
+            {
+                leftObstacles.Add(-1);
+            }
+            NativeList<int> rightObstacles = new NativeList<int>(Allocator.Temp);
+            for (int n = 0; n < minRight; ++n)
+            {
+                rightObstacles.Add(-1);
+            }
+
+            int leftCounter = 0;
+            int rightCounter = 0;
+            int i = optimalSplit;
+
+            int indexI = obstaclesIndices[i];
+
+            Obstacle obstacleI1 = obstacles[indexI];
+            Obstacle obstacleI2 = obstacles[obstacleI1.nextIndex];
+
+            for (int j = 0; j < obstaclesIndices.Length; ++j)
+            {
+                if (i == j)
+                {
+                    continue;
+                }
+
+                int indexJ = obstaclesIndices[j];
+
+                Obstacle obstacleJ1 = obstacles[indexJ];
+                Obstacle obstacleJ2 = obstacles[obstacleJ1.nextIndex];
+
+                float j1LeftOfI = RVOMath.leftOf(obstacleI1.point, obstacleI2.point, obstacleJ1.point);
+                float j2LeftOfI = RVOMath.leftOf(obstacleI1.point, obstacleI2.point, obstacleJ2.point);
+                
+                if (j1LeftOfI >= -math.EPSILON && j2LeftOfI >= -math.EPSILON)
+                {
+                    leftObstacles[leftCounter++] = indexJ;
+                }
+                else if (j1LeftOfI <= math.EPSILON && j2LeftOfI <= math.EPSILON)
+                {
+                    leftObstacles[rightCounter++] = indexJ;
+                }
+                else
+                {
+                    float t = RVOMath.det(obstacleI2.point - obstacleI1.point, obstacleJ1.point - obstacleI1.point) /
+                              RVOMath.det(obstacleI2.point - obstacleI1.point, obstacleJ1.point - obstacleJ2.point);
+
+                    float2 splitPoint = obstacleJ1.point + t * (obstacleJ2.point - obstacleJ1.point);
+
+                    int nextIndexJ = obstacleJ1.nextIndex;
+                    int indexNew = obstacles.Length;
+                    Obstacle newObstacle = new Obstacle()
+                    {
+                        point = splitPoint,
+                        prevIndex = indexJ,
+                        nextIndex = nextIndexJ,
+                        convex = true,
+                        direction = obstacleJ1.direction,
+                        id = indexNew
+                    };
+                    obstacles.Add(newObstacle);
+
+                    obstacleJ1.nextIndex = indexNew;
+                    obstacles[indexJ] = obstacleJ1;
+
+                    obstacleJ2.prevIndex = indexNew;
+                    obstacles[nextIndexJ] = obstacleJ2;
+
+                    if (j1LeftOfI > 0.0f)
+                    {
+                        leftObstacles[leftCounter++] = indexJ;
+                        rightObstacles[rightCounter++] = indexNew;
+                    }
+                    else
+                    {
+                        rightObstacles[rightCounter++] = indexJ;
+                        leftObstacles[leftCounter++] = indexNew;
+                    }
+                }
+            }
+            
+            node.obstacleIndex = indexI;
+            node.left = BuildObstacleTreeRecursive(ref obstacles, ref obstacleTree, in leftObstacles);
+            node.right = BuildObstacleTreeRecursive(ref obstacles, ref obstacleTree, in rightObstacles);
+
+            leftObstacles.Dispose();
+            rightObstacles.Dispose();
+            
+            obstacleTree.Add(node);
+            return obstacleTree.Length - 1;
         }
     }
 
