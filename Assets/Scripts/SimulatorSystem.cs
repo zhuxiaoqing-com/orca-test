@@ -48,7 +48,7 @@ public partial struct SimulatorSystem : ISystem
             ComputeNeighbors(ref agent, ref agentNeighbors, ref obstacleNeighbors);
             
             // 4. 计算新的移动速度
-            ComputeNewVelocity(ref agent, in agentNeighbors, out newVelocity);
+            ComputeNewVelocity(ref agent, in obstacleNeighbors, in agentNeighbors, out newVelocity);
             
             // 5. 根据新的移动速度，更新位置
             Update(ref agent, newVelocity);
@@ -76,16 +76,57 @@ public partial struct SimulatorSystem : ISystem
             }
         }
 
-        private void ComputeNewVelocity(ref Agent agent, in NativeList<KDTree.AgentNeighbor> neighbors, out float2 newVelocity)
+        private void ComputeNewVelocity(ref Agent agent, in NativeList<KDTree.ObstacleNeighbor> obstacleNeighbors, in NativeList<KDTree.AgentNeighbor> agentNeighbors, out float2 newVelocity)
         {
             NativeList<Line> orcaLines = new NativeList<Line>(Allocator.Temp);
             
             // 提前避障时间的倒数
+            float invTimeHorizonObst = 1.0f / agent.timeHorizonObst;
+
+            for (int i = 0; i < obstacleNeighbors.Length; ++i)
+            {
+                Obstacle obstacle1 = obstacleNeighbors[i].obstacle;
+                Obstacle obstacle2 = kdTree.obstacles[obstacle1.nextIndex];
+                
+                // 相对于Agent的位置
+                float2 relativePosition1 = obstacle1.point - agent.position;
+                float2 relativePosition2 = obstacle2.point - agent.position;
+                
+                // 是否障碍物的VO已经被之前的障碍物的ORCA line处理过
+                bool alreadyCovered = false;
+
+                for (int j = 0; j < orcaLines.Length; ++j)
+                {
+                    // invTimeHorizonObst * relativePosition1是相对于obstacle1的相对速度。
+                    // 因为line.direction是单位向量，所以distanceToLine1就是obstacle1的相对速度到line的距离。
+                    float distanceToLine1 = RVOMath.det(invTimeHorizonObst * relativePosition1 - orcaLines[j].point, orcaLines[j].direction);
+                    // distanceToLine2同上。
+                    float distanceToLine2 = RVOMath.det(invTimeHorizonObst * relativePosition2 - orcaLines[j].point, orcaLines[j].direction);
+                    // invTimeHorizonObst * agent.radius是提前避障时间内走完半径长度的速度
+                    // 两者差大于0则说明完全被line覆盖
+                    if (distanceToLine1 - invTimeHorizonObst * agent.radius >= -math.EPSILON &&
+                        distanceToLine2 - invTimeHorizonObst * agent.radius >= -math.EPSILON)
+                    {
+                        alreadyCovered = true;
+                        break;
+                    }
+                }
+                
+                // 已经被ORCA半平面覆盖，隐藏直接continue
+                if (alreadyCovered)
+                {
+                    continue;
+                }
+                
+                
+            }
+            
+            // 提前避障时间的倒数
             float invTimeHorizon = 1.0f / agent.timeHorizon;
 
-            for (int i = 0; i < neighbors.Length; ++i)
+            for (int i = 0; i < agentNeighbors.Length; ++i)
             {
-                Agent other = neighbors[i].agent;
+                Agent other = agentNeighbors[i].agent;
                 
                 // 相对位置：pB - pA
                 float2 relativePosition = other.position - agent.position;

@@ -13,8 +13,10 @@ public class AgentAuthoringAuthoring : MonoBehaviour
     public int maxNeighbors;
     [Header("KDTree查找邻接Agent时候的最大检测距离")]
     public float neighborDist;
-    [Header("提前避障的时间")]
+    [Header("提前避障的时间（Agent之间）")]
     public float timeHorizon;
+    [Header("提前避障的时间（静态障碍物）")]
+    public float timeHorizonObst;
     [Header("预期移动速率")]
     public float speed;
         
@@ -50,6 +52,7 @@ public class AgentAuthoringAuthoring : MonoBehaviour
                 neighborDist = authoring.neighborDist,
                 
                 timeHorizon = authoring.timeHorizon,
+                timeHorizonObst = authoring.timeHorizonObst,
                 
                 velocity = v,
                 prefVelocity = v
