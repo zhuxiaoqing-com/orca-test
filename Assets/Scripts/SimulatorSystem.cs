@@ -40,20 +40,22 @@ public partial struct SimulatorSystem : ISystem
             }
             
             float2 newVelocity;
-            NativeList<KDTree.AgentNeighbor> neighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
-            neighbors.Clear();
+            NativeList<KDTree.AgentNeighbor> agentNeighbors = new NativeList<KDTree.AgentNeighbor>(agent.maxNeighbors, Allocator.Temp);
+            NativeList<KDTree.ObstacleNeighbor> obstacleNeighbors = new NativeList<KDTree.ObstacleNeighbor>(agent.maxNeighbors, Allocator.Temp);
+            agentNeighbors.Clear();
             
             // 3. 从KDTree里查找附近的圆
-            ComputeNeighbors(ref agent, ref neighbors);
+            ComputeNeighbors(ref agent, ref agentNeighbors, ref obstacleNeighbors);
             
             // 4. 计算新的移动速度
-            ComputeNewVelocity(ref agent, in neighbors, out newVelocity);
+            ComputeNewVelocity(ref agent, in agentNeighbors, out newVelocity);
             
             // 5. 根据新的移动速度，更新位置
             Update(ref agent, newVelocity);
             transform.Position = new float3(agent.position.x, 0.0f, agent.position.y);
 
-            neighbors.Dispose();
+            agentNeighbors.Dispose();
+            obstacleNeighbors.Dispose();
         }
 
         private void Update(ref Agent agent, float2 newVelocity)
@@ -62,12 +64,15 @@ public partial struct SimulatorSystem : ISystem
             agent.position += agent.velocity * deltaTime;
         }
 
-        private void ComputeNeighbors(ref Agent agent, ref NativeList<KDTree.AgentNeighbor> neighbors)
+        private void ComputeNeighbors(ref Agent agent, ref NativeList<KDTree.AgentNeighbor> agentNeighbors, ref NativeList<KDTree.ObstacleNeighbor> obstacleNeighbors)
         {
+            float rangeSq = RVOMath.sqr(agent.timeHorizonObst * agent.maxSpeed + agent.radius);
+            kdTree.QueryObstacleNeighborsRecursive(agent, rangeSq, 0, ref obstacleNeighbors);
+            
             if (agent.maxNeighbors > 0)
             {
-                float rangeSq = RVOMath.sqr(agent.neighborDist);
-                kdTree.QueryNeighborsRecursive(agent, ref rangeSq, 0, ref neighbors);
+                rangeSq = RVOMath.sqr(agent.neighborDist);
+                kdTree.QueryAgentNeighborsRecursive(agent, ref rangeSq, 0, ref agentNeighbors);
             }
         }
 
@@ -396,9 +401,18 @@ public partial struct SimulatorSystem : ISystem
     [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
+        SystemHandle obstacleSysHandle = state.WorldUnmanaged.GetExistingUnmanagedSystem<ObstacleSystem>();
+        if (!state.WorldUnmanaged.IsSystemValid(obstacleSysHandle))
+        {
+            return;
+        }
+        ObstacleCollection obstacleCollection = state.EntityManager.GetComponentData<ObstacleCollection>(obstacleSysHandle);
+        
         NativeArray<Agent> agents = agentQuery.ToComponentDataArray<Agent>(Allocator.TempJob);
 
         KDTree kdTree = new KDTree();
+        kdTree.obstacleTree = obstacleCollection.obstacleTree;
+        kdTree.obstacles = obstacleCollection.obstacles;
         // 1. 构建KDTree
         kdTree.BuildAgentTree(ref agents);
 
@@ -409,7 +423,6 @@ public partial struct SimulatorSystem : ISystem
         }.ScheduleParallel(state.Dependency);
 
         state.Dependency = agents.Dispose(state.Dependency);
-
         state.Dependency = kdTree.Dispose(state.Dependency);
     }
 

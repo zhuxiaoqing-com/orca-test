@@ -27,4 +27,22 @@ public static class RVOMath
     {
         return det(a - c, b - a);
     }
+    
+    internal static float distSqPointLineSegment(float2 vector1, float2 vector2, float2 vector3)
+    {
+        float value = math.lengthsq(vector2 - vector1);
+        float r = value > 1E-05f ? math.dot((vector3 - vector1), (vector2 - vector1)) / value : 0f;
+
+        if (r < 0.0f)
+        {
+            return math.lengthsq(vector3 - vector1);
+        }
+
+        if (r > 1.0f)
+        {
+            return math.lengthsq(vector3 - vector2);
+        }
+
+        return math.lengthsq(vector3 - (vector1 + r * (vector2 - vector1)));
+    }
 }

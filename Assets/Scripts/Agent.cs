@@ -46,6 +46,10 @@ public struct Agent : IComponentData
     /// 提前避障的时间（可以大于帧间隔deltaTime，表示要提前避障）
     /// </summary>
     public float timeHorizon;
+    /// <summary>
+    /// 静态障碍物避障时间
+    /// </summary>
+    public float timeHorizonObst;
     
     /// <summary>
     /// 移动的目标位置，用来计算期望速度prefVelocity
