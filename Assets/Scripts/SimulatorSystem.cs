@@ -85,7 +85,9 @@ public partial struct SimulatorSystem : ISystem
 
             for (int i = 0; i < obstacleNeighbors.Length; ++i)
             {
+                // 障碍物左端点O1
                 Obstacle obstacle1 = obstacleNeighbors[i].obstacle;
+                // 障碍物右端点O2
                 Obstacle obstacle2 = kdTree.obstacles[obstacle1.nextIndex];
                 
                 // 相对于Agent的位置
@@ -118,7 +120,37 @@ public partial struct SimulatorSystem : ISystem
                     continue;
                 }
                 
+                float distSq1 = math.lengthsq(relativePosition1);
+                float distSq2 = math.lengthsq(relativePosition2);
+
+                float radiusSq = RVOMath.sqr(agent.radius);
                 
+                // 静态障碍物的一条边的线段O2-O1
+                float2 obstacleVector = obstacle2.point - obstacle1.point;
+                // s等于：O1到Agent的向量，在O2-O1上的投影，除以O2-O1的长度
+                float s = math.dot(-relativePosition1, obstacleVector) / math.lengthsq(obstacleVector);
+                // 注意，因为上一步s多除了一个O2-O1的长度，因此这里的s * obstacleVector
+                // 其实就是Agent在O2-O1上的投影向量。
+                // distSqLine就是Agent到静态障碍物边的垂直距离的平方
+                float distSqLine = math.lengthsq(-relativePosition1 - s * obstacleVector);
+
+                Line line;
+                
+                // s < 0.0说明Agent到O2-O1的垂足在线段外，O1的一侧；
+                // distSq1 <= radiusSq，说明O1在Agent的圆内。
+                if (s < 0.0f && distSq1 <= radiusSq)
+                {
+                    /* Agent和静态障碍物边的左端点有碰撞 */
+                    if (obstacle1.convex)
+                    {
+                        // Agent只能是朝着不会碰撞O1的另一边运动，因此line和原点相交
+                        line.point = new float2(0.0f, 0.0f);
+                        // 方向垂直于Agent到O1的向量
+                        line.direction = math.normalizesafe(new float2(-relativePosition1.y, relativePosition1.x));
+                        orcaLines.Add(line);
+                    }
+                    continue;
+                }
             }
             
             // 提前避障时间的倒数
