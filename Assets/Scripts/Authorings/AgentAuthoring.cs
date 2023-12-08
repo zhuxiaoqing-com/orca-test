@@ -3,7 +3,7 @@ using Unity.Mathematics;
 using Unity.Transforms;
 using UnityEngine;
 
-public class AgentAuthoringAuthoring : MonoBehaviour
+public class AgentAuthoring : MonoBehaviour
 {
     [Header("避障半径")]
     public float radius;
@@ -20,11 +20,11 @@ public class AgentAuthoringAuthoring : MonoBehaviour
     [Header("预期移动速率")]
     public float speed;
         
-    private class AgentAuthoringBaker : Baker<AgentAuthoringAuthoring>
+    private class AgentAuthoringBaker : Baker<AgentAuthoring>
     {
         private static int agentID = 1;
         
-        public override void Bake(AgentAuthoringAuthoring authoring)
+        public override void Bake(AgentAuthoring authoring)
         {
             Transform t = authoring.transform;
             float3 position = t.position;

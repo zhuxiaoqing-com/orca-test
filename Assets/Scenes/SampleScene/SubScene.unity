@@ -159,6 +159,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &4223145
 MeshRenderer:
@@ -261,6 +262,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &7243994
 MeshRenderer:
@@ -363,6 +365,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &9776309
 MeshRenderer:
@@ -465,6 +468,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &14445362
 MeshRenderer:
@@ -567,6 +571,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &15249656
 MeshRenderer:
@@ -669,6 +674,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &18618401
 MeshRenderer:
@@ -771,6 +777,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &20944868
 MeshRenderer:
@@ -873,6 +880,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &22567680
 MeshRenderer:
@@ -975,6 +983,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &23003941
 MeshRenderer:
@@ -1077,6 +1086,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &38202541
 MeshRenderer:
@@ -1179,6 +1189,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &40032695
 MeshRenderer:
@@ -1281,6 +1292,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &40568316
 MeshRenderer:
@@ -1383,6 +1395,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &43234925
 MeshRenderer:
@@ -1485,6 +1498,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &45071886
 MeshRenderer:
@@ -1587,6 +1601,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &49629863
 MeshRenderer:
@@ -1689,6 +1704,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &53902971
 MeshRenderer:
@@ -1791,6 +1807,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &54709960
 MeshRenderer:
@@ -1893,6 +1910,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &56282114
 MeshRenderer:
@@ -1995,6 +2013,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &57726220
 MeshRenderer:
@@ -2097,6 +2116,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &61767058
 MeshRenderer:
@@ -2199,6 +2219,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &61909302
 MeshRenderer:
@@ -2301,6 +2322,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &69239478
 MeshRenderer:
@@ -2403,6 +2425,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &72852228
 MeshRenderer:
@@ -2505,6 +2528,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &77546669
 MeshRenderer:
@@ -2607,6 +2631,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &83689923
 MeshRenderer:
@@ -2709,6 +2734,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &84572217
 MeshRenderer:
@@ -2811,6 +2837,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &86165359
 MeshRenderer:
@@ -2913,6 +2940,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &87609355
 MeshRenderer:
@@ -3015,6 +3043,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &92588273
 MeshRenderer:
@@ -3117,6 +3146,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &93469624
 MeshRenderer:
@@ -3219,6 +3249,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &97310047
 MeshRenderer:
@@ -3321,6 +3352,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &100370975
 MeshRenderer:
@@ -3423,6 +3455,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &104825171
 MeshRenderer:
@@ -3525,6 +3558,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &107605167
 MeshRenderer:
@@ -3627,6 +3661,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &108295272
 MeshRenderer:
@@ -3729,6 +3764,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &110075039
 MeshRenderer:
@@ -3831,6 +3867,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &110991132
 MeshRenderer:
@@ -3933,6 +3970,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &114815679
 MeshRenderer:
@@ -4035,6 +4073,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &115459323
 MeshRenderer:
@@ -4137,6 +4176,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &116011834
 MeshRenderer:
@@ -4239,6 +4279,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &116765638
 MeshRenderer:
@@ -4341,6 +4382,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &119728536
 MeshRenderer:
@@ -4443,6 +4485,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &121832713
 MeshRenderer:
@@ -4545,6 +4588,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &122727123
 MeshRenderer:
@@ -4647,6 +4691,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &123357779
 MeshRenderer:
@@ -4749,6 +4794,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &124562128
 MeshRenderer:
@@ -4851,6 +4897,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &124875354
 MeshRenderer:
@@ -4953,6 +5000,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &125335307
 MeshRenderer:
@@ -5055,6 +5103,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &126344558
 MeshRenderer:
@@ -5157,6 +5206,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &126978121
 MeshRenderer:
@@ -5259,6 +5309,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &132975024
 MeshRenderer:
@@ -5361,6 +5412,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &134036215
 MeshRenderer:
@@ -5463,6 +5515,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &137985023
 MeshRenderer:
@@ -5565,6 +5618,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &138127692
 MeshRenderer:
@@ -5667,6 +5721,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &141490341
 MeshRenderer:
@@ -5769,6 +5824,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &142045762
 MeshRenderer:
@@ -5871,6 +5927,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &144600023
 MeshRenderer:
@@ -5973,6 +6030,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &145167743
 MeshRenderer:
@@ -6075,6 +6133,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &145717147
 MeshRenderer:
@@ -6177,6 +6236,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &145905588
 MeshRenderer:
@@ -6279,6 +6339,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &146211776
 MeshRenderer:
@@ -6381,6 +6442,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &148755787
 MeshRenderer:
@@ -6483,6 +6545,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &150646625
 MeshRenderer:
@@ -6585,6 +6648,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &154899737
 MeshRenderer:
@@ -6687,6 +6751,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &157356885
 MeshRenderer:
@@ -6789,6 +6854,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &157679182
 MeshRenderer:
@@ -6891,6 +6957,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &158034051
 MeshRenderer:
@@ -6993,6 +7060,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &159166062
 MeshRenderer:
@@ -7095,6 +7163,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &159411792
 MeshRenderer:
@@ -7197,6 +7266,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &166482937
 MeshRenderer:
@@ -7299,6 +7369,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &170463539
 MeshRenderer:
@@ -7401,6 +7472,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &170482615
 MeshRenderer:
@@ -7503,6 +7575,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &175109121
 MeshRenderer:
@@ -7605,6 +7678,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &178483961
 MeshRenderer:
@@ -7707,6 +7781,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &178960090
 MeshRenderer:
@@ -7809,6 +7884,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &179187083
 MeshRenderer:
@@ -7911,6 +7987,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &179233526
 MeshRenderer:
@@ -8013,6 +8090,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &180388143
 MeshRenderer:
@@ -8115,6 +8193,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &180835938
 MeshRenderer:
@@ -8217,6 +8296,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &183462353
 MeshRenderer:
@@ -8319,6 +8399,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &185219547
 MeshRenderer:
@@ -8421,6 +8502,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &185825904
 MeshRenderer:
@@ -8523,6 +8605,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &186438565
 MeshRenderer:
@@ -8625,6 +8708,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &186971197
 MeshRenderer:
@@ -8727,6 +8811,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &188899881
 MeshRenderer:
@@ -8829,6 +8914,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &190020714
 MeshRenderer:
@@ -8931,6 +9017,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &193848691
 MeshRenderer:
@@ -9033,6 +9120,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &194488793
 MeshRenderer:
@@ -9135,6 +9223,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &195480376
 MeshRenderer:
@@ -9237,6 +9326,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &195642661
 MeshRenderer:
@@ -9339,6 +9429,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &195926032
 MeshRenderer:
@@ -9441,6 +9532,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &197256823
 MeshRenderer:
@@ -9543,6 +9635,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &203576290
 MeshRenderer:
@@ -9645,6 +9738,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &205231835
 MeshRenderer:
@@ -9747,6 +9841,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &205246704
 MeshRenderer:
@@ -9849,6 +9944,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &210242646
 MeshRenderer:
@@ -9951,6 +10047,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &210683200
 MeshRenderer:
@@ -10053,6 +10150,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &215254216
 MeshRenderer:
@@ -10155,6 +10253,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &215481891
 MeshRenderer:
@@ -10257,6 +10356,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &217400253
 MeshRenderer:
@@ -10359,6 +10459,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &218465423
 MeshRenderer:
@@ -10461,6 +10562,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &219265198
 MeshRenderer:
@@ -10563,6 +10665,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &225292092
 MeshRenderer:
@@ -10665,6 +10768,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &226041017
 MeshRenderer:
@@ -10767,6 +10871,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &226132839
 MeshRenderer:
@@ -10869,6 +10974,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &226808326
 MeshRenderer:
@@ -10971,6 +11077,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &229095826
 MeshRenderer:
@@ -11073,6 +11180,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &229546909
 MeshRenderer:
@@ -11175,6 +11283,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &232306712
 MeshRenderer:
@@ -11277,6 +11386,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &239471587
 MeshRenderer:
@@ -11379,6 +11489,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &241027647
 MeshRenderer:
@@ -11481,6 +11592,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &241330728
 MeshRenderer:
@@ -11583,6 +11695,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &242891803
 MeshRenderer:
@@ -11685,6 +11798,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &245653174
 MeshRenderer:
@@ -11787,6 +11901,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &247738476
 MeshRenderer:
@@ -11889,6 +12004,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &248695236
 MeshRenderer:
@@ -11991,6 +12107,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &253391818
 MeshRenderer:
@@ -12093,6 +12210,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &255758381
 MeshRenderer:
@@ -12195,6 +12313,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &256352548
 MeshRenderer:
@@ -12297,6 +12416,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &258789897
 MeshRenderer:
@@ -12399,6 +12519,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &259768978
 MeshRenderer:
@@ -12501,6 +12622,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &262064000
 MeshRenderer:
@@ -12603,6 +12725,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &262132317
 MeshRenderer:
@@ -12705,6 +12828,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &265842442
 MeshRenderer:
@@ -12807,6 +12931,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &269669895
 MeshRenderer:
@@ -12909,6 +13034,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &272990814
 MeshRenderer:
@@ -13011,6 +13137,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &273696714
 MeshRenderer:
@@ -13113,6 +13240,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &276676222
 MeshRenderer:
@@ -13215,6 +13343,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &280621973
 MeshRenderer:
@@ -13317,6 +13446,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &282264044
 MeshRenderer:
@@ -13419,6 +13549,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &284546935
 MeshRenderer:
@@ -13521,6 +13652,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &291989124
 MeshRenderer:
@@ -13623,6 +13755,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &294292398
 MeshRenderer:
@@ -13725,6 +13858,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &296816253
 MeshRenderer:
@@ -13827,6 +13961,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &298967077
 MeshRenderer:
@@ -13929,6 +14064,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &300434093
 MeshRenderer:
@@ -14031,6 +14167,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &306038057
 MeshRenderer:
@@ -14133,6 +14270,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &306709868
 MeshRenderer:
@@ -14235,6 +14373,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &307129824
 MeshRenderer:
@@ -14337,6 +14476,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &314170079
 MeshRenderer:
@@ -14439,6 +14579,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &314278573
 MeshRenderer:
@@ -14541,6 +14682,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &315654114
 MeshRenderer:
@@ -14643,6 +14785,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &322184150
 MeshRenderer:
@@ -14745,6 +14888,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &322303188
 MeshRenderer:
@@ -14847,6 +14991,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &323195420
 MeshRenderer:
@@ -14949,6 +15094,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &325348747
 MeshRenderer:
@@ -15051,6 +15197,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &328826019
 MeshRenderer:
@@ -15153,6 +15300,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &332775825
 MeshRenderer:
@@ -15255,6 +15403,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &335512903
 MeshRenderer:
@@ -15357,6 +15506,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &337333590
 MeshRenderer:
@@ -15459,6 +15609,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &339348384
 MeshRenderer:
@@ -15561,6 +15712,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &340685788
 MeshRenderer:
@@ -15663,6 +15815,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &340975918
 MeshRenderer:
@@ -15765,6 +15918,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &341813429
 MeshRenderer:
@@ -15867,6 +16021,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &343832713
 MeshRenderer:
@@ -15969,6 +16124,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &344521526
 MeshRenderer:
@@ -16071,6 +16227,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &344996052
 MeshRenderer:
@@ -16173,6 +16330,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &346360683
 MeshRenderer:
@@ -16275,6 +16433,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &346887967
 MeshRenderer:
@@ -16377,6 +16536,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &347640315
 MeshRenderer:
@@ -16479,6 +16639,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &350732538
 MeshRenderer:
@@ -16581,6 +16742,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &354901528
 MeshRenderer:
@@ -16683,6 +16845,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &360250108
 MeshRenderer:
@@ -16785,6 +16948,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &360650667
 MeshRenderer:
@@ -16887,6 +17051,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &362866597
 MeshRenderer:
@@ -16989,6 +17154,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &369045920
 MeshRenderer:
@@ -17091,6 +17257,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &369357382
 MeshRenderer:
@@ -17193,6 +17360,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &373641202
 MeshRenderer:
@@ -17295,6 +17463,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &373698032
 MeshRenderer:
@@ -17397,6 +17566,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &377156007
 MeshRenderer:
@@ -17499,6 +17669,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &377828955
 MeshRenderer:
@@ -17601,6 +17772,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &378864793
 MeshRenderer:
@@ -17703,6 +17875,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &381486834
 MeshRenderer:
@@ -17805,6 +17978,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &384790113
 MeshRenderer:
@@ -17907,6 +18081,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &387377243
 MeshRenderer:
@@ -18009,6 +18184,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &388405575
 MeshRenderer:
@@ -18111,6 +18287,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &388611220
 MeshRenderer:
@@ -18213,6 +18390,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &388681677
 MeshRenderer:
@@ -18315,6 +18493,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &389830596
 MeshRenderer:
@@ -18417,6 +18596,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &390943186
 MeshRenderer:
@@ -18519,6 +18699,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &391455776
 MeshRenderer:
@@ -18621,6 +18802,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &391918810
 MeshRenderer:
@@ -18723,6 +18905,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &392802513
 MeshRenderer:
@@ -18825,6 +19008,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &395755457
 MeshRenderer:
@@ -18927,6 +19111,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &397004804
 MeshRenderer:
@@ -19029,6 +19214,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &397939871
 MeshRenderer:
@@ -19131,6 +19317,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &397998595
 MeshRenderer:
@@ -19233,6 +19420,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &398856661
 MeshRenderer:
@@ -19335,6 +19523,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &400240824
 MeshRenderer:
@@ -19437,6 +19626,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &402968985
 MeshRenderer:
@@ -19539,6 +19729,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &403313551
 MeshRenderer:
@@ -19641,6 +19832,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &404422740
 MeshRenderer:
@@ -19743,6 +19935,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &404614401
 MeshRenderer:
@@ -19845,6 +20038,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &406886591
 MeshRenderer:
@@ -19947,6 +20141,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &410167574
 MeshRenderer:
@@ -20049,6 +20244,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &412942630
 MeshRenderer:
@@ -20151,6 +20347,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &415676056
 MeshRenderer:
@@ -20253,6 +20450,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &421703978
 MeshRenderer:
@@ -20355,6 +20553,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &423442997
 MeshRenderer:
@@ -20457,6 +20656,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &423889723
 MeshRenderer:
@@ -20559,6 +20759,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &424067304
 MeshRenderer:
@@ -20661,6 +20862,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &424521049
 MeshRenderer:
@@ -20763,6 +20965,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &426748300
 MeshRenderer:
@@ -20865,6 +21068,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &427369027
 MeshRenderer:
@@ -20967,6 +21171,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &430335620
 MeshRenderer:
@@ -21069,6 +21274,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &430416409
 MeshRenderer:
@@ -21171,6 +21377,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &431714989
 MeshRenderer:
@@ -21273,6 +21480,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &438169495
 MeshRenderer:
@@ -21375,6 +21583,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &441201806
 MeshRenderer:
@@ -21477,6 +21686,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &443889016
 MeshRenderer:
@@ -21579,6 +21789,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &445219773
 MeshRenderer:
@@ -21681,6 +21892,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &445989965
 MeshRenderer:
@@ -21783,6 +21995,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &446155049
 MeshRenderer:
@@ -21885,6 +22098,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &446908472
 MeshRenderer:
@@ -21987,6 +22201,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &447935579
 MeshRenderer:
@@ -22089,6 +22304,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &448324810
 MeshRenderer:
@@ -22191,6 +22407,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &451368558
 MeshRenderer:
@@ -22293,6 +22510,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &455673640
 MeshRenderer:
@@ -22395,6 +22613,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &458712489
 MeshRenderer:
@@ -22497,6 +22716,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &459043657
 MeshRenderer:
@@ -22599,6 +22819,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &459282000
 MeshRenderer:
@@ -22701,6 +22922,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &459373063
 MeshRenderer:
@@ -22803,6 +23025,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &460189775
 MeshRenderer:
@@ -22905,6 +23128,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &461588996
 MeshRenderer:
@@ -23007,6 +23231,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &463305650
 MeshRenderer:
@@ -23109,6 +23334,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &467262836
 MeshRenderer:
@@ -23211,6 +23437,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &468366766
 MeshRenderer:
@@ -23313,6 +23540,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &468996155
 MeshRenderer:
@@ -23415,6 +23643,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &469741963
 MeshRenderer:
@@ -23517,6 +23746,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &470577363
 MeshRenderer:
@@ -23619,6 +23849,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &470780368
 MeshRenderer:
@@ -23721,6 +23952,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &472553990
 MeshRenderer:
@@ -23823,6 +24055,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &473734265
 MeshRenderer:
@@ -23925,6 +24158,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &474705295
 MeshRenderer:
@@ -24027,6 +24261,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &476240649
 MeshRenderer:
@@ -24129,6 +24364,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &476406914
 MeshRenderer:
@@ -24231,6 +24467,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &479685818
 MeshRenderer:
@@ -24333,6 +24570,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &484288809
 MeshRenderer:
@@ -24435,6 +24673,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &484342904
 MeshRenderer:
@@ -24537,6 +24776,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &486505558
 MeshRenderer:
@@ -24639,6 +24879,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &490260377
 MeshRenderer:
@@ -24741,6 +24982,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &495371441
 MeshRenderer:
@@ -24843,6 +25085,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &496762565
 MeshRenderer:
@@ -24945,6 +25188,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &496844497
 MeshRenderer:
@@ -25047,6 +25291,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &498521125
 MeshRenderer:
@@ -25149,6 +25394,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &500075958
 MeshRenderer:
@@ -25251,6 +25497,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &500136075
 MeshRenderer:
@@ -25353,6 +25600,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &500293165
 MeshRenderer:
@@ -25455,6 +25703,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &500813745
 MeshRenderer:
@@ -25557,6 +25806,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &503249765
 MeshRenderer:
@@ -25659,6 +25909,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &505718689
 MeshRenderer:
@@ -25761,6 +26012,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &506327749
 MeshRenderer:
@@ -25863,6 +26115,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &506759450
 MeshRenderer:
@@ -25965,6 +26218,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &507695529
 MeshRenderer:
@@ -26067,6 +26321,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &510697579
 MeshRenderer:
@@ -26169,6 +26424,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &514809036
 MeshRenderer:
@@ -26271,6 +26527,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &515894375
 MeshRenderer:
@@ -26373,6 +26630,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &520738558
 MeshRenderer:
@@ -26475,6 +26733,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &521359395
 MeshRenderer:
@@ -26577,6 +26836,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &525810996
 MeshRenderer:
@@ -26679,6 +26939,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &528353007
 MeshRenderer:
@@ -26781,6 +27042,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &529918138
 MeshRenderer:
@@ -26883,6 +27145,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &530107132
 MeshRenderer:
@@ -26985,6 +27248,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &531817660
 MeshRenderer:
@@ -27087,6 +27351,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &532210338
 MeshRenderer:
@@ -27189,6 +27454,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &534479977
 MeshRenderer:
@@ -27291,6 +27557,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &534561253
 MeshRenderer:
@@ -27393,6 +27660,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &534941852
 MeshRenderer:
@@ -27495,6 +27763,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &537787278
 MeshRenderer:
@@ -27597,6 +27866,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &538205890
 MeshRenderer:
@@ -27699,6 +27969,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &538734779
 MeshRenderer:
@@ -27801,6 +28072,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &541576102
 MeshRenderer:
@@ -27903,6 +28175,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &545416214
 MeshRenderer:
@@ -28005,6 +28278,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &548226307
 MeshRenderer:
@@ -28107,6 +28381,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &548228560
 MeshRenderer:
@@ -28209,6 +28484,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &552981133
 MeshRenderer:
@@ -28311,6 +28587,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &553200402
 MeshRenderer:
@@ -28413,6 +28690,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &555860802
 MeshRenderer:
@@ -28515,6 +28793,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &556034400
 MeshRenderer:
@@ -28617,6 +28896,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &558964220
 MeshRenderer:
@@ -28719,6 +28999,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &560222410
 MeshRenderer:
@@ -28821,6 +29102,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &562905701
 MeshRenderer:
@@ -28923,6 +29205,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &568635588
 MeshRenderer:
@@ -29025,6 +29308,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &569181600
 MeshRenderer:
@@ -29127,6 +29411,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &572363861
 MeshRenderer:
@@ -29229,6 +29514,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &572625346
 MeshRenderer:
@@ -29331,6 +29617,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &573232282
 MeshRenderer:
@@ -29433,6 +29720,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &577331767
 MeshRenderer:
@@ -29535,6 +29823,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &580203434
 MeshRenderer:
@@ -29637,6 +29926,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &581712785
 MeshRenderer:
@@ -29739,6 +30029,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &582434723
 MeshRenderer:
@@ -29841,6 +30132,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &583452596
 MeshRenderer:
@@ -29943,6 +30235,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &583935254
 MeshRenderer:
@@ -30045,6 +30338,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &584063652
 MeshRenderer:
@@ -30147,6 +30441,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &585670716
 MeshRenderer:
@@ -30249,6 +30544,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &586104588
 MeshRenderer:
@@ -30351,6 +30647,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &586472306
 MeshRenderer:
@@ -30453,6 +30750,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &586554119
 MeshRenderer:
@@ -30555,6 +30853,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &587383608
 MeshRenderer:
@@ -30657,6 +30956,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &588986085
 MeshRenderer:
@@ -30759,6 +31059,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &590627574
 MeshRenderer:
@@ -30861,6 +31162,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &592893032
 MeshRenderer:
@@ -30963,6 +31265,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &594796270
 MeshRenderer:
@@ -31065,6 +31368,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &595043107
 MeshRenderer:
@@ -31167,6 +31471,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &595596538
 MeshRenderer:
@@ -31269,6 +31574,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &595912744
 MeshRenderer:
@@ -31371,6 +31677,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &599192511
 MeshRenderer:
@@ -31473,6 +31780,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &600351589
 MeshRenderer:
@@ -31575,6 +31883,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &601747591
 MeshRenderer:
@@ -31677,6 +31986,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &602574158
 MeshRenderer:
@@ -31779,6 +32089,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &603878929
 MeshRenderer:
@@ -31881,6 +32192,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &607300911
 MeshRenderer:
@@ -31983,6 +32295,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &610212328
 MeshRenderer:
@@ -32085,6 +32398,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &611335088
 MeshRenderer:
@@ -32187,6 +32501,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &611492548
 MeshRenderer:
@@ -32289,6 +32604,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &614613200
 MeshRenderer:
@@ -32391,6 +32707,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &615951500
 MeshRenderer:
@@ -32493,6 +32810,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &616500731
 MeshRenderer:
@@ -32595,6 +32913,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &616706172
 MeshRenderer:
@@ -32697,6 +33016,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &617244785
 MeshRenderer:
@@ -32799,6 +33119,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &619591164
 MeshRenderer:
@@ -32901,6 +33222,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &626216537
 MeshRenderer:
@@ -33003,6 +33325,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &626997516
 MeshRenderer:
@@ -33105,6 +33428,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &632414816
 MeshRenderer:
@@ -33207,6 +33531,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &638840610
 MeshRenderer:
@@ -33309,6 +33634,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &647732342
 MeshRenderer:
@@ -33411,6 +33737,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &649295551
 MeshRenderer:
@@ -33513,6 +33840,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &651477011
 MeshRenderer:
@@ -33615,6 +33943,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &652250646
 MeshRenderer:
@@ -33717,6 +34046,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &652292430
 MeshRenderer:
@@ -33819,6 +34149,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &652974008
 MeshRenderer:
@@ -33921,6 +34252,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &655460397
 MeshRenderer:
@@ -34023,6 +34355,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &656242439
 MeshRenderer:
@@ -34125,6 +34458,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &656983108
 MeshRenderer:
@@ -34227,6 +34561,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &658341606
 MeshRenderer:
@@ -34329,6 +34664,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &658388797
 MeshRenderer:
@@ -34431,6 +34767,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &658705375
 MeshRenderer:
@@ -34533,6 +34870,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &662821341
 MeshRenderer:
@@ -34635,6 +34973,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &662913025
 MeshRenderer:
@@ -34737,6 +35076,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &663134285
 MeshRenderer:
@@ -34839,6 +35179,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &668121287
 MeshRenderer:
@@ -34941,6 +35282,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &669370058
 MeshRenderer:
@@ -35043,6 +35385,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &670363478
 MeshRenderer:
@@ -35145,6 +35488,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &680384901
 MeshRenderer:
@@ -35247,6 +35591,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &681212766
 MeshRenderer:
@@ -35349,6 +35694,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &683321344
 MeshRenderer:
@@ -35451,6 +35797,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &683328841
 MeshRenderer:
@@ -35553,6 +35900,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &683931193
 MeshRenderer:
@@ -35655,6 +36003,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &685376342
 MeshRenderer:
@@ -35757,6 +36106,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &685422451
 MeshRenderer:
@@ -35859,6 +36209,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &685628583
 MeshRenderer:
@@ -35961,6 +36312,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &687202580
 MeshRenderer:
@@ -36063,6 +36415,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &687245840
 MeshRenderer:
@@ -36165,6 +36518,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &688830259
 MeshRenderer:
@@ -36267,6 +36621,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &690367328
 MeshRenderer:
@@ -36369,6 +36724,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &691997273
 MeshRenderer:
@@ -36471,6 +36827,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &692862864
 MeshRenderer:
@@ -36573,6 +36930,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &696176278
 MeshRenderer:
@@ -36675,6 +37033,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &697059505
 MeshRenderer:
@@ -36777,6 +37136,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &700696779
 MeshRenderer:
@@ -36879,6 +37239,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &704995835
 MeshRenderer:
@@ -36981,6 +37342,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &705077373
 MeshRenderer:
@@ -37083,6 +37445,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &705108780
 MeshRenderer:
@@ -37185,6 +37548,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &705337124
 MeshRenderer:
@@ -37287,6 +37651,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &707552028
 MeshRenderer:
@@ -37389,6 +37754,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &709831781
 MeshRenderer:
@@ -37491,6 +37857,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &710593381
 MeshRenderer:
@@ -37593,6 +37960,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &711909696
 MeshRenderer:
@@ -37695,6 +38063,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &714013154
 MeshRenderer:
@@ -37797,6 +38166,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &715711948
 MeshRenderer:
@@ -37899,6 +38269,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &715761276
 MeshRenderer:
@@ -38001,6 +38372,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &715860269
 MeshRenderer:
@@ -38103,6 +38475,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &717246028
 MeshRenderer:
@@ -38205,6 +38578,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &717317757
 MeshRenderer:
@@ -38307,6 +38681,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &718316945
 MeshRenderer:
@@ -38409,6 +38784,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &718654057
 MeshRenderer:
@@ -38511,6 +38887,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &719793041
 MeshRenderer:
@@ -38613,6 +38990,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &719924048
 MeshRenderer:
@@ -38715,6 +39093,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &721248468
 MeshRenderer:
@@ -38817,6 +39196,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &724562944
 MeshRenderer:
@@ -38919,6 +39299,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &725129589
 MeshRenderer:
@@ -39021,6 +39402,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &729121825
 MeshRenderer:
@@ -39123,6 +39505,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &731761503
 MeshRenderer:
@@ -39225,6 +39608,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &732062648
 MeshRenderer:
@@ -39327,6 +39711,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &732945778
 MeshRenderer:
@@ -39429,6 +39814,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &733641038
 MeshRenderer:
@@ -39531,6 +39917,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &736567222
 MeshRenderer:
@@ -39633,6 +40020,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &737231458
 MeshRenderer:
@@ -39735,6 +40123,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &738427466
 MeshRenderer:
@@ -39837,6 +40226,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &739596533
 MeshRenderer:
@@ -39939,6 +40329,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &741709255
 MeshRenderer:
@@ -40041,6 +40432,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &744916886
 MeshRenderer:
@@ -40143,6 +40535,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &746330181
 MeshRenderer:
@@ -40245,6 +40638,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &747208217
 MeshRenderer:
@@ -40347,6 +40741,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &748328692
 MeshRenderer:
@@ -40449,6 +40844,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &751655285
 MeshRenderer:
@@ -40551,6 +40947,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &751941702
 MeshRenderer:
@@ -40653,6 +41050,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &759890828
 MeshRenderer:
@@ -40755,6 +41153,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &762200090
 MeshRenderer:
@@ -40857,6 +41256,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &762933111
 MeshRenderer:
@@ -41027,6 +41427,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &764994635
 MeshRenderer:
@@ -41129,6 +41530,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &766992831
 MeshRenderer:
@@ -41231,6 +41633,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &769758723
 MeshRenderer:
@@ -41333,6 +41736,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &772090586
 MeshRenderer:
@@ -41435,6 +41839,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &773241599
 MeshRenderer:
@@ -41537,6 +41942,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &774832528
 MeshRenderer:
@@ -41639,6 +42045,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &778963563
 MeshRenderer:
@@ -41741,6 +42148,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &785483402
 MeshRenderer:
@@ -41843,6 +42251,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &787658023
 MeshRenderer:
@@ -41945,6 +42354,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &789516692
 MeshRenderer:
@@ -42047,6 +42457,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &790159408
 MeshRenderer:
@@ -42149,6 +42560,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &790518031
 MeshRenderer:
@@ -42251,6 +42663,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &791426800
 MeshRenderer:
@@ -42353,6 +42766,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &791588500
 MeshRenderer:
@@ -42455,6 +42869,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &796619207
 MeshRenderer:
@@ -42557,6 +42972,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &797038863
 MeshRenderer:
@@ -42659,6 +43075,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &797981682
 MeshRenderer:
@@ -42761,6 +43178,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &799604976
 MeshRenderer:
@@ -42863,6 +43281,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &800642454
 MeshRenderer:
@@ -42965,6 +43384,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &801815713
 MeshRenderer:
@@ -43067,6 +43487,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &802099041
 MeshRenderer:
@@ -43169,6 +43590,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &802963669
 MeshRenderer:
@@ -43271,6 +43693,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &804740994
 MeshRenderer:
@@ -43373,6 +43796,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &804979238
 MeshRenderer:
@@ -43475,6 +43899,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &805560872
 MeshRenderer:
@@ -43577,6 +44002,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &806032676
 MeshRenderer:
@@ -43679,6 +44105,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &806370918
 MeshRenderer:
@@ -43781,6 +44208,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &819166742
 MeshRenderer:
@@ -43883,6 +44311,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &822031780
 MeshRenderer:
@@ -43985,6 +44414,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &822965230
 MeshRenderer:
@@ -44087,6 +44517,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &823033965
 MeshRenderer:
@@ -44189,6 +44620,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &823269039
 MeshRenderer:
@@ -44291,6 +44723,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &825496662
 MeshRenderer:
@@ -44393,6 +44826,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &826632246
 MeshRenderer:
@@ -44495,6 +44929,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &828008408
 MeshRenderer:
@@ -44597,6 +45032,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &829054627
 MeshRenderer:
@@ -44699,6 +45135,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &831193359
 MeshRenderer:
@@ -44801,6 +45238,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &831566755
 MeshRenderer:
@@ -44903,6 +45341,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &834686141
 MeshRenderer:
@@ -45005,6 +45444,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &835548521
 MeshRenderer:
@@ -45107,6 +45547,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &839141187
 MeshRenderer:
@@ -45209,6 +45650,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &839919628
 MeshRenderer:
@@ -45311,6 +45753,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &841041257
 MeshRenderer:
@@ -45413,6 +45856,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &842070816
 MeshRenderer:
@@ -45515,6 +45959,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &842196804
 MeshRenderer:
@@ -45617,6 +46062,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &843574795
 MeshRenderer:
@@ -45719,6 +46165,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &847502488
 MeshRenderer:
@@ -45821,6 +46268,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &851519405
 MeshRenderer:
@@ -45923,6 +46371,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &851816815
 MeshRenderer:
@@ -46025,6 +46474,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &852457230
 MeshRenderer:
@@ -46127,6 +46577,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &856800084
 MeshRenderer:
@@ -46229,6 +46680,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &864041346
 MeshRenderer:
@@ -46331,6 +46783,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &868847478
 MeshRenderer:
@@ -46433,6 +46886,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &873160716
 MeshRenderer:
@@ -46535,6 +46989,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &877161208
 MeshRenderer:
@@ -46637,6 +47092,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &880939668
 MeshRenderer:
@@ -46739,6 +47195,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &892389274
 MeshRenderer:
@@ -46841,6 +47298,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &892461113
 MeshRenderer:
@@ -46943,6 +47401,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &893630556
 MeshRenderer:
@@ -47045,6 +47504,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &896513866
 MeshRenderer:
@@ -47147,6 +47607,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &896777022
 MeshRenderer:
@@ -47249,6 +47710,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &898949064
 MeshRenderer:
@@ -47351,6 +47813,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &899978826
 MeshRenderer:
@@ -47453,6 +47916,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &900675388
 MeshRenderer:
@@ -47555,6 +48019,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &902858875
 MeshRenderer:
@@ -47657,6 +48122,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &903443092
 MeshRenderer:
@@ -47759,6 +48225,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &908583602
 MeshRenderer:
@@ -47861,6 +48328,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &910197447
 MeshRenderer:
@@ -47963,6 +48431,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &911368047
 MeshRenderer:
@@ -48065,6 +48534,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &911583012
 MeshRenderer:
@@ -48167,6 +48637,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &914062005
 MeshRenderer:
@@ -48269,6 +48740,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &921014429
 MeshRenderer:
@@ -48371,6 +48843,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &923613330
 MeshRenderer:
@@ -48473,6 +48946,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &925589514
 MeshRenderer:
@@ -48575,6 +49049,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &926581763
 MeshRenderer:
@@ -48677,6 +49152,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &926824876
 MeshRenderer:
@@ -48779,6 +49255,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &927041196
 MeshRenderer:
@@ -48881,6 +49358,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &928965161
 MeshRenderer:
@@ -48983,6 +49461,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &929230261
 MeshRenderer:
@@ -49085,6 +49564,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &929290750
 MeshRenderer:
@@ -49187,6 +49667,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &929956029
 MeshRenderer:
@@ -49289,6 +49770,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &929975514
 MeshRenderer:
@@ -49391,6 +49873,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &931388883
 MeshRenderer:
@@ -49493,6 +49976,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &932310733
 MeshRenderer:
@@ -49595,6 +50079,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &933858520
 MeshRenderer:
@@ -49697,6 +50182,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &935301713
 MeshRenderer:
@@ -49799,6 +50285,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &937109294
 MeshRenderer:
@@ -49901,6 +50388,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &937119159
 MeshRenderer:
@@ -50003,6 +50491,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &939455132
 MeshRenderer:
@@ -50105,6 +50594,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &943062496
 MeshRenderer:
@@ -50207,6 +50697,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &943101325
 MeshRenderer:
@@ -50309,6 +50800,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &944964574
 MeshRenderer:
@@ -50411,6 +50903,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &946143246
 MeshRenderer:
@@ -50513,6 +51006,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &948148968
 MeshRenderer:
@@ -50615,6 +51109,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &949612792
 MeshRenderer:
@@ -50717,6 +51212,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &951417876
 MeshRenderer:
@@ -50819,6 +51315,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &956782061
 MeshRenderer:
@@ -50921,6 +51418,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &961328703
 MeshRenderer:
@@ -51023,6 +51521,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &963450496
 MeshRenderer:
@@ -51125,6 +51624,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &969183985
 MeshRenderer:
@@ -51227,6 +51727,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &969469874
 MeshRenderer:
@@ -51329,6 +51830,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &971160524
 MeshRenderer:
@@ -51431,6 +51933,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &972971985
 MeshRenderer:
@@ -51533,6 +52036,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &974632658
 MeshRenderer:
@@ -51635,6 +52139,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &975207279
 MeshRenderer:
@@ -51737,6 +52242,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &976977926
 MeshRenderer:
@@ -51839,6 +52345,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &977285104
 MeshRenderer:
@@ -51941,6 +52448,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &977977030
 MeshRenderer:
@@ -52043,6 +52551,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &978829198
 MeshRenderer:
@@ -52145,6 +52654,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &982523063
 MeshRenderer:
@@ -52247,6 +52757,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &984141078
 MeshRenderer:
@@ -52349,6 +52860,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &987210505
 MeshRenderer:
@@ -52451,6 +52963,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &988408032
 MeshRenderer:
@@ -52553,6 +53066,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &990374363
 MeshRenderer:
@@ -52655,6 +53169,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &994127157
 MeshRenderer:
@@ -52757,6 +53272,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1003989092
 MeshRenderer:
@@ -52859,6 +53375,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1009823694
 MeshRenderer:
@@ -52961,6 +53478,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1011072601
 MeshRenderer:
@@ -53063,6 +53581,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1011451868
 MeshRenderer:
@@ -53165,6 +53684,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1013093123
 MeshRenderer:
@@ -53267,6 +53787,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1015306353
 MeshRenderer:
@@ -53369,6 +53890,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1019284672
 MeshRenderer:
@@ -53471,6 +53993,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1019392692
 MeshRenderer:
@@ -53573,6 +54096,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1019795300
 MeshRenderer:
@@ -53675,6 +54199,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1022859565
 MeshRenderer:
@@ -53777,6 +54302,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1023227827
 MeshRenderer:
@@ -53879,6 +54405,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1025380439
 MeshRenderer:
@@ -53981,6 +54508,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1028336427
 MeshRenderer:
@@ -54083,6 +54611,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1033989377
 MeshRenderer:
@@ -54185,6 +54714,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1037015030
 MeshRenderer:
@@ -54287,6 +54817,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1038805213
 MeshRenderer:
@@ -54389,6 +54920,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1040757940
 MeshRenderer:
@@ -54491,6 +55023,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1043524239
 MeshRenderer:
@@ -54593,6 +55126,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1043607158
 MeshRenderer:
@@ -54695,6 +55229,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1047521543
 MeshRenderer:
@@ -54797,6 +55332,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1047957730
 MeshRenderer:
@@ -54899,6 +55435,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1048993028
 MeshRenderer:
@@ -55001,6 +55538,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1049082266
 MeshRenderer:
@@ -55103,6 +55641,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1049225863
 MeshRenderer:
@@ -55205,6 +55744,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1050921627
 MeshRenderer:
@@ -55307,6 +55847,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1051702283
 MeshRenderer:
@@ -55409,6 +55950,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1052126602
 MeshRenderer:
@@ -55511,6 +56053,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1054972090
 MeshRenderer:
@@ -55613,6 +56156,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1059327764
 MeshRenderer:
@@ -55715,6 +56259,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1067893794
 MeshRenderer:
@@ -55817,6 +56362,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1070936469
 MeshRenderer:
@@ -55919,6 +56465,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1073651323
 MeshRenderer:
@@ -56021,6 +56568,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1076785478
 MeshRenderer:
@@ -56123,6 +56671,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1076898637
 MeshRenderer:
@@ -56225,6 +56774,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1082726443
 MeshRenderer:
@@ -56327,6 +56877,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1087368145
 MeshRenderer:
@@ -56429,6 +56980,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1088051064
 MeshRenderer:
@@ -56531,6 +57083,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1090303393
 MeshRenderer:
@@ -56633,6 +57186,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1090831068
 MeshRenderer:
@@ -56735,6 +57289,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1091654833
 MeshRenderer:
@@ -56837,6 +57392,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1100556893
 MeshRenderer:
@@ -56939,6 +57495,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1100833450
 MeshRenderer:
@@ -57041,6 +57598,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1101633771
 MeshRenderer:
@@ -57143,6 +57701,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1102634941
 MeshRenderer:
@@ -57245,6 +57804,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1104330862
 MeshRenderer:
@@ -57347,6 +57907,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1105206919
 MeshRenderer:
@@ -57449,6 +58010,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1106085774
 MeshRenderer:
@@ -57551,6 +58113,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1107192611
 MeshRenderer:
@@ -57653,6 +58216,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1107659544
 MeshRenderer:
@@ -57755,6 +58319,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1108553271
 MeshRenderer:
@@ -57857,6 +58422,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1109088426
 MeshRenderer:
@@ -57959,6 +58525,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1110042465
 MeshRenderer:
@@ -58061,6 +58628,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1110432944
 MeshRenderer:
@@ -58163,6 +58731,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1115212518
 MeshRenderer:
@@ -58265,6 +58834,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1117589982
 MeshRenderer:
@@ -58367,6 +58937,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1118649341
 MeshRenderer:
@@ -58469,6 +59040,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1118982898
 MeshRenderer:
@@ -58571,6 +59143,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1120864007
 MeshRenderer:
@@ -58673,6 +59246,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1123230544
 MeshRenderer:
@@ -58775,6 +59349,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1126906960
 MeshRenderer:
@@ -58877,6 +59452,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1126996850
 MeshRenderer:
@@ -58979,6 +59555,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1129788716
 MeshRenderer:
@@ -59081,6 +59658,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1133438651
 MeshRenderer:
@@ -59183,6 +59761,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1138865343
 MeshRenderer:
@@ -59285,6 +59864,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1141929208
 MeshRenderer:
@@ -59387,6 +59967,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1145338050
 MeshRenderer:
@@ -59489,6 +60070,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1146553349
 MeshRenderer:
@@ -59591,6 +60173,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1147095591
 MeshRenderer:
@@ -59693,6 +60276,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1148028244
 MeshRenderer:
@@ -59795,6 +60379,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1150068954
 MeshRenderer:
@@ -59897,6 +60482,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1151268084
 MeshRenderer:
@@ -59999,6 +60585,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1154512306
 MeshRenderer:
@@ -60101,6 +60688,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1155688547
 MeshRenderer:
@@ -60203,6 +60791,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1155977363
 MeshRenderer:
@@ -60305,6 +60894,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1158639160
 MeshRenderer:
@@ -60407,6 +60997,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1160003488
 MeshRenderer:
@@ -60509,6 +61100,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1160975296
 MeshRenderer:
@@ -60611,6 +61203,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1162445188
 MeshRenderer:
@@ -60713,6 +61306,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1166840484
 MeshRenderer:
@@ -60815,6 +61409,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1168028820
 MeshRenderer:
@@ -60917,6 +61512,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1170418005
 MeshRenderer:
@@ -61019,6 +61615,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1172644998
 MeshRenderer:
@@ -61121,6 +61718,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1177735470
 MeshRenderer:
@@ -61223,6 +61821,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1180981508
 MeshRenderer:
@@ -61325,6 +61924,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1181107637
 MeshRenderer:
@@ -61427,6 +62027,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1181466415
 MeshRenderer:
@@ -61529,6 +62130,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1181674344
 MeshRenderer:
@@ -61631,6 +62233,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1181787811
 MeshRenderer:
@@ -61733,6 +62336,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1182611076
 MeshRenderer:
@@ -61835,6 +62439,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1183436058
 MeshRenderer:
@@ -61937,6 +62542,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1184674390
 MeshRenderer:
@@ -62039,6 +62645,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1185434594
 MeshRenderer:
@@ -62141,6 +62748,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1187390730
 MeshRenderer:
@@ -62243,6 +62851,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1192369554
 MeshRenderer:
@@ -62345,6 +62954,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1193752920
 MeshRenderer:
@@ -62447,6 +63057,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1193793003
 MeshRenderer:
@@ -62549,6 +63160,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1199233625
 MeshRenderer:
@@ -62651,6 +63263,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1199787480
 MeshRenderer:
@@ -62753,6 +63366,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1202689852
 MeshRenderer:
@@ -62855,6 +63469,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1203100498
 MeshRenderer:
@@ -62957,6 +63572,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1203710185
 MeshRenderer:
@@ -63059,6 +63675,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1205015354
 MeshRenderer:
@@ -63161,6 +63778,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1206981894
 MeshRenderer:
@@ -63263,6 +63881,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1210387074
 MeshRenderer:
@@ -63365,6 +63984,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1211138994
 MeshRenderer:
@@ -63467,6 +64087,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1213582909
 MeshRenderer:
@@ -63569,6 +64190,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1214025249
 MeshRenderer:
@@ -63671,6 +64293,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1215270627
 MeshRenderer:
@@ -63773,6 +64396,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1215833842
 MeshRenderer:
@@ -63875,6 +64499,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1220132044
 MeshRenderer:
@@ -63977,6 +64602,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1221622656
 MeshRenderer:
@@ -64079,6 +64705,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1225061640
 MeshRenderer:
@@ -64181,6 +64808,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1226226986
 MeshRenderer:
@@ -64283,6 +64911,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1227142126
 MeshRenderer:
@@ -64385,6 +65014,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1229351804
 MeshRenderer:
@@ -64487,6 +65117,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1232059834
 MeshRenderer:
@@ -64589,6 +65220,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1232291217
 MeshRenderer:
@@ -64691,6 +65323,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1233031572
 MeshRenderer:
@@ -64793,6 +65426,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1237241880
 MeshRenderer:
@@ -64895,6 +65529,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1238731374
 MeshRenderer:
@@ -64997,6 +65632,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1238782294
 MeshRenderer:
@@ -65099,6 +65735,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1239616100
 MeshRenderer:
@@ -65201,6 +65838,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1239627520
 MeshRenderer:
@@ -65303,6 +65941,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1239965431
 MeshRenderer:
@@ -65405,6 +66044,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1241325176
 MeshRenderer:
@@ -65507,6 +66147,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1248558889
 MeshRenderer:
@@ -65609,6 +66250,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1251296115
 MeshRenderer:
@@ -65711,6 +66353,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1254569134
 MeshRenderer:
@@ -65813,6 +66456,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1255347488
 MeshRenderer:
@@ -65915,6 +66559,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1255841849
 MeshRenderer:
@@ -66017,6 +66662,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1258057160
 MeshRenderer:
@@ -66119,6 +66765,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1259072260
 MeshRenderer:
@@ -66221,6 +66868,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1263247965
 MeshRenderer:
@@ -66323,6 +66971,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1273731160
 MeshRenderer:
@@ -66425,6 +67074,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1274394192
 MeshRenderer:
@@ -66527,6 +67177,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1276839248
 MeshRenderer:
@@ -66629,6 +67280,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1279804159
 MeshRenderer:
@@ -66731,6 +67383,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1279817085
 MeshRenderer:
@@ -66833,6 +67486,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1281749425
 MeshRenderer:
@@ -66935,6 +67589,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1282168453
 MeshRenderer:
@@ -67037,6 +67692,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1283737808
 MeshRenderer:
@@ -67139,6 +67795,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1285951553
 MeshRenderer:
@@ -67241,6 +67898,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1292361039
 MeshRenderer:
@@ -67343,6 +68001,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1293773823
 MeshRenderer:
@@ -67445,6 +68104,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1295135004
 MeshRenderer:
@@ -67547,6 +68207,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1299374013
 MeshRenderer:
@@ -67649,6 +68310,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1300347348
 MeshRenderer:
@@ -67751,6 +68413,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1302037841
 MeshRenderer:
@@ -67853,6 +68516,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1303296104
 MeshRenderer:
@@ -67955,6 +68619,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1305177442
 MeshRenderer:
@@ -68057,6 +68722,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1305207562
 MeshRenderer:
@@ -68159,6 +68825,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1306621901
 MeshRenderer:
@@ -68261,6 +68928,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1306806967
 MeshRenderer:
@@ -68363,6 +69031,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1307055824
 MeshRenderer:
@@ -68465,6 +69134,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1307853640
 MeshRenderer:
@@ -68567,6 +69237,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1309368254
 MeshRenderer:
@@ -68669,6 +69340,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1313395615
 MeshRenderer:
@@ -68771,6 +69443,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1315460456
 MeshRenderer:
@@ -68873,6 +69546,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1315762185
 MeshRenderer:
@@ -68975,6 +69649,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1316548263
 MeshRenderer:
@@ -69077,6 +69752,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1317071194
 MeshRenderer:
@@ -69179,6 +69855,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1318372167
 MeshRenderer:
@@ -69281,6 +69958,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1321320556
 MeshRenderer:
@@ -69383,6 +70061,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1322507455
 MeshRenderer:
@@ -69485,6 +70164,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1323857243
 MeshRenderer:
@@ -69587,6 +70267,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1324230587
 MeshRenderer:
@@ -69689,6 +70370,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1326086058
 MeshRenderer:
@@ -69791,6 +70473,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1327723569
 MeshRenderer:
@@ -69893,6 +70576,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1331545103
 MeshRenderer:
@@ -69995,6 +70679,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1332516427
 MeshRenderer:
@@ -70097,6 +70782,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1333218311
 MeshRenderer:
@@ -70199,6 +70885,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1333767510
 MeshRenderer:
@@ -70301,6 +70988,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1335625149
 MeshRenderer:
@@ -70403,6 +71091,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1336705005
 MeshRenderer:
@@ -70505,6 +71194,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1337897559
 MeshRenderer:
@@ -70607,6 +71297,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1338084548
 MeshRenderer:
@@ -70709,6 +71400,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1340334071
 MeshRenderer:
@@ -70811,6 +71503,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1341828199
 MeshRenderer:
@@ -70913,6 +71606,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1343509746
 MeshRenderer:
@@ -71015,6 +71709,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1343978267
 MeshRenderer:
@@ -71117,6 +71812,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1345538900
 MeshRenderer:
@@ -71219,6 +71915,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1345911738
 MeshRenderer:
@@ -71321,6 +72018,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1346762862
 MeshRenderer:
@@ -71423,6 +72121,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1348743173
 MeshRenderer:
@@ -71525,6 +72224,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1348951961
 MeshRenderer:
@@ -71627,6 +72327,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1357008453
 MeshRenderer:
@@ -71729,6 +72430,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1358038090
 MeshRenderer:
@@ -71831,6 +72533,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1359726971
 MeshRenderer:
@@ -71933,6 +72636,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1361167769
 MeshRenderer:
@@ -72035,6 +72739,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1362466861
 MeshRenderer:
@@ -72137,6 +72842,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1366278113
 MeshRenderer:
@@ -72239,6 +72945,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1366458132
 MeshRenderer:
@@ -72341,6 +73048,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1369921881
 MeshRenderer:
@@ -72443,6 +73151,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1370003231
 MeshRenderer:
@@ -72545,6 +73254,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1372236086
 MeshRenderer:
@@ -72647,6 +73357,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1373237175
 MeshRenderer:
@@ -72749,6 +73460,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1375511700
 MeshRenderer:
@@ -72851,6 +73563,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1376141788
 MeshRenderer:
@@ -72953,6 +73666,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1376838341
 MeshRenderer:
@@ -73055,6 +73769,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1380624513
 MeshRenderer:
@@ -73157,6 +73872,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1384033378
 MeshRenderer:
@@ -73259,6 +73975,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1384878176
 MeshRenderer:
@@ -73361,6 +74078,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1386188528
 MeshRenderer:
@@ -73463,6 +74181,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1393541598
 MeshRenderer:
@@ -73565,6 +74284,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1397008722
 MeshRenderer:
@@ -73667,6 +74387,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1403816858
 MeshRenderer:
@@ -73769,6 +74490,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1411987002
 MeshRenderer:
@@ -73871,6 +74593,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1412009622
 MeshRenderer:
@@ -73973,6 +74696,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1412304040
 MeshRenderer:
@@ -74075,6 +74799,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1415436846
 MeshRenderer:
@@ -74177,6 +74902,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1417520080
 MeshRenderer:
@@ -74279,6 +75005,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1418897217
 MeshRenderer:
@@ -74381,6 +75108,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1419320434
 MeshRenderer:
@@ -74483,6 +75211,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1419963143
 MeshRenderer:
@@ -74585,6 +75314,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1422010941
 MeshRenderer:
@@ -74687,6 +75417,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1422549431
 MeshRenderer:
@@ -74789,6 +75520,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1423859115
 MeshRenderer:
@@ -74891,6 +75623,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1425063493
 MeshRenderer:
@@ -74993,6 +75726,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1426820466
 MeshRenderer:
@@ -75095,6 +75829,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1426979202
 MeshRenderer:
@@ -75197,6 +75932,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1427343960
 MeshRenderer:
@@ -75299,6 +76035,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1430208650
 MeshRenderer:
@@ -75401,6 +76138,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1433059457
 MeshRenderer:
@@ -75503,6 +76241,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1434070012
 MeshRenderer:
@@ -75605,6 +76344,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1441948250
 MeshRenderer:
@@ -75707,6 +76447,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1444210038
 MeshRenderer:
@@ -75809,6 +76550,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1444809222
 MeshRenderer:
@@ -75911,6 +76653,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1446073143
 MeshRenderer:
@@ -76013,6 +76756,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1448150444
 MeshRenderer:
@@ -76115,6 +76859,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1448413130
 MeshRenderer:
@@ -76217,6 +76962,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1449141843
 MeshRenderer:
@@ -76319,6 +77065,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1455671851
 MeshRenderer:
@@ -76421,6 +77168,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1456787616
 MeshRenderer:
@@ -76523,6 +77271,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1457034279
 MeshRenderer:
@@ -76625,6 +77374,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1459662567
 MeshRenderer:
@@ -76727,6 +77477,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1461542088
 MeshRenderer:
@@ -76829,6 +77580,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1461908989
 MeshRenderer:
@@ -76931,6 +77683,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1462119308
 MeshRenderer:
@@ -77033,6 +77786,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1465254972
 MeshRenderer:
@@ -77135,6 +77889,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1465421544
 MeshRenderer:
@@ -77237,6 +77992,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1468651900
 MeshRenderer:
@@ -77339,6 +78095,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1468871696
 MeshRenderer:
@@ -77441,6 +78198,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1472428845
 MeshRenderer:
@@ -77543,6 +78301,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1472809589
 MeshRenderer:
@@ -77645,6 +78404,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1473299418
 MeshRenderer:
@@ -77747,6 +78507,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1477157998
 MeshRenderer:
@@ -77849,6 +78610,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1482584188
 MeshRenderer:
@@ -77951,6 +78713,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1483561764
 MeshRenderer:
@@ -78053,6 +78816,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1484883567
 MeshRenderer:
@@ -78155,6 +78919,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1485251793
 MeshRenderer:
@@ -78257,6 +79022,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1485783081
 MeshRenderer:
@@ -78359,6 +79125,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1492157028
 MeshRenderer:
@@ -78461,6 +79228,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1493024706
 MeshRenderer:
@@ -78563,6 +79331,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1493659025
 MeshRenderer:
@@ -78665,6 +79434,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1497757713
 MeshRenderer:
@@ -78767,6 +79537,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1501929031
 MeshRenderer:
@@ -78869,6 +79640,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1502651899
 MeshRenderer:
@@ -78971,6 +79743,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1504996788
 MeshRenderer:
@@ -79073,6 +79846,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1506469838
 MeshRenderer:
@@ -79175,6 +79949,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1506830887
 MeshRenderer:
@@ -79277,6 +80052,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1509961961
 MeshRenderer:
@@ -79379,6 +80155,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1510088223
 MeshRenderer:
@@ -79481,6 +80258,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1514320818
 MeshRenderer:
@@ -79583,6 +80361,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1514593152
 MeshRenderer:
@@ -79685,6 +80464,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1517017114
 MeshRenderer:
@@ -79787,6 +80567,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1521625176
 MeshRenderer:
@@ -79889,6 +80670,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1521716066
 MeshRenderer:
@@ -79991,6 +80773,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1522980798
 MeshRenderer:
@@ -80093,6 +80876,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1523905227
 MeshRenderer:
@@ -80195,6 +80979,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1526181710
 MeshRenderer:
@@ -80297,6 +81082,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1527102570
 MeshRenderer:
@@ -80399,6 +81185,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1528746949
 MeshRenderer:
@@ -80501,6 +81288,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1532294965
 MeshRenderer:
@@ -80603,6 +81391,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1537984188
 MeshRenderer:
@@ -80705,6 +81494,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1539676093
 MeshRenderer:
@@ -80807,6 +81597,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1541783144
 MeshRenderer:
@@ -80909,6 +81700,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1545419772
 MeshRenderer:
@@ -81011,6 +81803,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1551386626
 MeshRenderer:
@@ -81113,6 +81906,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1557240882
 MeshRenderer:
@@ -81215,6 +82009,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1561266830
 MeshRenderer:
@@ -81317,6 +82112,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1562455036
 MeshRenderer:
@@ -81419,6 +82215,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1563878711
 MeshRenderer:
@@ -81521,6 +82318,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1564561953
 MeshRenderer:
@@ -81623,6 +82421,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1565219591
 MeshRenderer:
@@ -81725,6 +82524,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1566811914
 MeshRenderer:
@@ -81827,6 +82627,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1572672921
 MeshRenderer:
@@ -81929,6 +82730,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1581262677
 MeshRenderer:
@@ -82031,6 +82833,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1582390844
 MeshRenderer:
@@ -82133,6 +82936,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1586563867
 MeshRenderer:
@@ -82235,6 +83039,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1587526074
 MeshRenderer:
@@ -82337,6 +83142,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1587762514
 MeshRenderer:
@@ -82439,6 +83245,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1589747629
 MeshRenderer:
@@ -82541,6 +83348,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1589764440
 MeshRenderer:
@@ -82643,6 +83451,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1590939225
 MeshRenderer:
@@ -82745,6 +83554,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1592440226
 MeshRenderer:
@@ -82847,6 +83657,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1592509266
 MeshRenderer:
@@ -82949,6 +83760,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1593331307
 MeshRenderer:
@@ -83051,6 +83863,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1597967160
 MeshRenderer:
@@ -83153,6 +83966,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1598214411
 MeshRenderer:
@@ -83255,6 +84069,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1599523161
 MeshRenderer:
@@ -83357,6 +84172,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1600652998
 MeshRenderer:
@@ -83459,6 +84275,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1601527971
 MeshRenderer:
@@ -83561,6 +84378,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1601549552
 MeshRenderer:
@@ -83663,6 +84481,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1604820375
 MeshRenderer:
@@ -83765,6 +84584,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1607467017
 MeshRenderer:
@@ -83867,6 +84687,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1610412965
 MeshRenderer:
@@ -83969,6 +84790,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1610705381
 MeshRenderer:
@@ -84071,6 +84893,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1611090898
 MeshRenderer:
@@ -84173,6 +84996,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1611658956
 MeshRenderer:
@@ -84275,6 +85099,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1612889934
 MeshRenderer:
@@ -84377,6 +85202,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1615783877
 MeshRenderer:
@@ -84479,6 +85305,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1618922964
 MeshRenderer:
@@ -84581,6 +85408,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1619365980
 MeshRenderer:
@@ -84683,6 +85511,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1626763014
 MeshRenderer:
@@ -84785,6 +85614,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1628496896
 MeshRenderer:
@@ -84887,6 +85717,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1630736399
 MeshRenderer:
@@ -84989,6 +85820,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1633781664
 MeshRenderer:
@@ -85091,6 +85923,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1634081490
 MeshRenderer:
@@ -85193,6 +86026,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1635541699
 MeshRenderer:
@@ -85295,6 +86129,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1636181376
 MeshRenderer:
@@ -85397,6 +86232,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1642021031
 MeshRenderer:
@@ -85499,6 +86335,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1644328861
 MeshRenderer:
@@ -85601,6 +86438,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1654242682
 MeshRenderer:
@@ -85703,6 +86541,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1655954631
 MeshRenderer:
@@ -85805,6 +86644,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1658551672
 MeshRenderer:
@@ -85907,6 +86747,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1661164167
 MeshRenderer:
@@ -86009,6 +86850,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1665132041
 MeshRenderer:
@@ -86111,6 +86953,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1671341807
 MeshRenderer:
@@ -86213,6 +87056,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1675906841
 MeshRenderer:
@@ -86315,6 +87159,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1678655915
 MeshRenderer:
@@ -86417,6 +87262,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1679557591
 MeshRenderer:
@@ -86519,6 +87365,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1685154633
 MeshRenderer:
@@ -86621,6 +87468,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1685937922
 MeshRenderer:
@@ -86723,6 +87571,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1691460319
 MeshRenderer:
@@ -86825,6 +87674,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1695748896
 MeshRenderer:
@@ -86927,6 +87777,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1696272152
 MeshRenderer:
@@ -87029,6 +87880,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1698960183
 MeshRenderer:
@@ -87131,6 +87983,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1702382272
 MeshRenderer:
@@ -87233,6 +88086,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1702385961
 MeshRenderer:
@@ -87335,6 +88189,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1703013274
 MeshRenderer:
@@ -87437,6 +88292,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1704487339
 MeshRenderer:
@@ -87539,6 +88395,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1712125700
 MeshRenderer:
@@ -87641,6 +88498,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1713036380
 MeshRenderer:
@@ -87743,6 +88601,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1721275477
 MeshRenderer:
@@ -87845,6 +88704,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1723193518
 MeshRenderer:
@@ -87947,6 +88807,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1724368986
 MeshRenderer:
@@ -88049,6 +88910,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1731362480
 MeshRenderer:
@@ -88151,6 +89013,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1733511144
 MeshRenderer:
@@ -88253,6 +89116,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1734200469
 MeshRenderer:
@@ -88355,6 +89219,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1738142662
 MeshRenderer:
@@ -88457,6 +89322,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1739154361
 MeshRenderer:
@@ -88559,6 +89425,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1744658798
 MeshRenderer:
@@ -88661,6 +89528,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1745325582
 MeshRenderer:
@@ -88763,6 +89631,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1745971539
 MeshRenderer:
@@ -88865,6 +89734,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1746246566
 MeshRenderer:
@@ -88967,6 +89837,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1748718481
 MeshRenderer:
@@ -89069,6 +89940,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1749365142
 MeshRenderer:
@@ -89171,6 +90043,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1749749692
 MeshRenderer:
@@ -89273,6 +90146,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1752928299
 MeshRenderer:
@@ -89375,6 +90249,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1754706875
 MeshRenderer:
@@ -89477,6 +90352,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1754903497
 MeshRenderer:
@@ -89579,6 +90455,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1758856449
 MeshRenderer:
@@ -89681,6 +90558,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1761589122
 MeshRenderer:
@@ -89783,6 +90661,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1766070997
 MeshRenderer:
@@ -89885,6 +90764,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1766897524
 MeshRenderer:
@@ -89987,6 +90867,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1767209826
 MeshRenderer:
@@ -90089,6 +90970,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1768962373
 MeshRenderer:
@@ -90191,6 +91073,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1769285663
 MeshRenderer:
@@ -90293,6 +91176,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1770311713
 MeshRenderer:
@@ -90395,6 +91279,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1775051722
 MeshRenderer:
@@ -90497,6 +91382,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1775219622
 MeshRenderer:
@@ -90599,6 +91485,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1776194057
 MeshRenderer:
@@ -90701,6 +91588,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1776333836
 MeshRenderer:
@@ -90803,6 +91691,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1777093153
 MeshRenderer:
@@ -90905,6 +91794,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1782155762
 MeshRenderer:
@@ -91007,6 +91897,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1782621716
 MeshRenderer:
@@ -91109,6 +92000,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1784824857
 MeshRenderer:
@@ -91211,6 +92103,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1787118444
 MeshRenderer:
@@ -91313,6 +92206,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1791014429
 MeshRenderer:
@@ -91415,6 +92309,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1792485371
 MeshRenderer:
@@ -91517,6 +92412,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1795658006
 MeshRenderer:
@@ -91619,6 +92515,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1796862136
 MeshRenderer:
@@ -91721,6 +92618,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1801487376
 MeshRenderer:
@@ -91823,6 +92721,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1808399894
 MeshRenderer:
@@ -91925,6 +92824,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1808488231
 MeshRenderer:
@@ -92027,6 +92927,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1811343595
 MeshRenderer:
@@ -92129,6 +93030,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1811885825
 MeshRenderer:
@@ -92231,6 +93133,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1814203088
 MeshRenderer:
@@ -92333,6 +93236,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1814612723
 MeshRenderer:
@@ -92435,6 +93339,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1817296854
 MeshRenderer:
@@ -92537,6 +93442,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1819991667
 MeshRenderer:
@@ -92639,6 +93545,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1820101019
 MeshRenderer:
@@ -92741,6 +93648,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1820108496
 MeshRenderer:
@@ -92843,6 +93751,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1820508315
 MeshRenderer:
@@ -92945,6 +93854,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1822755120
 MeshRenderer:
@@ -93047,6 +93957,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1827479378
 MeshRenderer:
@@ -93149,6 +94060,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1834374087
 MeshRenderer:
@@ -93251,6 +94163,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1837897965
 MeshRenderer:
@@ -93353,6 +94266,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1841913035
 MeshRenderer:
@@ -93455,6 +94369,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1847624789
 MeshRenderer:
@@ -93557,6 +94472,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1848679128
 MeshRenderer:
@@ -93659,6 +94575,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1850636755
 MeshRenderer:
@@ -93761,6 +94678,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1854902292
 MeshRenderer:
@@ -93863,6 +94781,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1855801850
 MeshRenderer:
@@ -93965,6 +94884,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1858702530
 MeshRenderer:
@@ -94067,6 +94987,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1860497447
 MeshRenderer:
@@ -94169,6 +95090,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1862116041
 MeshRenderer:
@@ -94271,6 +95193,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1865251770
 MeshRenderer:
@@ -94373,6 +95296,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1867907090
 MeshRenderer:
@@ -94475,6 +95399,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1868421508
 MeshRenderer:
@@ -94577,6 +95502,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1869639837
 MeshRenderer:
@@ -94679,6 +95605,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1870627101
 MeshRenderer:
@@ -94781,6 +95708,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1874626322
 MeshRenderer:
@@ -94883,6 +95811,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1875749301
 MeshRenderer:
@@ -94985,6 +95914,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1875786274
 MeshRenderer:
@@ -95087,6 +96017,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1876273777
 MeshRenderer:
@@ -95189,6 +96120,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1877108226
 MeshRenderer:
@@ -95291,6 +96223,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1877220321
 MeshRenderer:
@@ -95393,6 +96326,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1878455599
 MeshRenderer:
@@ -95495,6 +96429,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1879444938
 MeshRenderer:
@@ -95597,6 +96532,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1880019970
 MeshRenderer:
@@ -95699,6 +96635,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1880556377
 MeshRenderer:
@@ -95801,6 +96738,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1886287111
 MeshRenderer:
@@ -95903,6 +96841,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1889213976
 MeshRenderer:
@@ -96005,6 +96944,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1892281671
 MeshRenderer:
@@ -96107,6 +97047,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1893057635
 MeshRenderer:
@@ -96209,6 +97150,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1895860048
 MeshRenderer:
@@ -96311,6 +97253,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1899018373
 MeshRenderer:
@@ -96413,6 +97356,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1901827088
 MeshRenderer:
@@ -96515,6 +97459,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1903212996
 MeshRenderer:
@@ -96617,6 +97562,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1904500991
 MeshRenderer:
@@ -96719,6 +97665,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1905280687
 MeshRenderer:
@@ -96821,6 +97768,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1906627346
 MeshRenderer:
@@ -96923,6 +97871,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1907339395
 MeshRenderer:
@@ -97025,6 +97974,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1908251455
 MeshRenderer:
@@ -97127,6 +98077,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1914245853
 MeshRenderer:
@@ -97229,6 +98180,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1919664858
 MeshRenderer:
@@ -97331,6 +98283,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1920633147
 MeshRenderer:
@@ -97433,6 +98386,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1921731510
 MeshRenderer:
@@ -97535,6 +98489,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1927175079
 MeshRenderer:
@@ -97637,6 +98592,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1927445650
 MeshRenderer:
@@ -97739,6 +98695,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1928725823
 MeshRenderer:
@@ -97841,6 +98798,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1929437022
 MeshRenderer:
@@ -97943,6 +98901,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1934363594
 MeshRenderer:
@@ -98045,6 +99004,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1940264964
 MeshRenderer:
@@ -98147,6 +99107,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1941078639
 MeshRenderer:
@@ -98249,6 +99210,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1943893308
 MeshRenderer:
@@ -98351,6 +99313,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1945576420
 MeshRenderer:
@@ -98453,6 +99416,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1946687892
 MeshRenderer:
@@ -98555,6 +99519,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1947649737
 MeshRenderer:
@@ -98657,6 +99622,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1947757451
 MeshRenderer:
@@ -98759,6 +99725,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1947835348
 MeshRenderer:
@@ -98861,6 +99828,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1948669056
 MeshRenderer:
@@ -98963,6 +99931,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1949479728
 MeshRenderer:
@@ -99065,6 +100034,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1952063822
 MeshRenderer:
@@ -99167,6 +100137,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1953083606
 MeshRenderer:
@@ -99269,6 +100240,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1962031006
 MeshRenderer:
@@ -99371,6 +100343,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1963612797
 MeshRenderer:
@@ -99473,6 +100446,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1968267912
 MeshRenderer:
@@ -99575,6 +100549,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1977078931
 MeshRenderer:
@@ -99677,6 +100652,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1983002856
 MeshRenderer:
@@ -99779,6 +100755,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1984106489
 MeshRenderer:
@@ -99881,6 +100858,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1985488275
 MeshRenderer:
@@ -99983,6 +100961,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1986161069
 MeshRenderer:
@@ -100085,6 +101064,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1987442078
 MeshRenderer:
@@ -100187,6 +101167,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1987914146
 MeshRenderer:
@@ -100289,6 +101270,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1987953543
 MeshRenderer:
@@ -100391,6 +101373,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1988106983
 MeshRenderer:
@@ -100493,6 +101476,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1991066072
 MeshRenderer:
@@ -100595,6 +101579,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1992123179
 MeshRenderer:
@@ -100697,6 +101682,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1995239287
 MeshRenderer:
@@ -100799,6 +101785,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1996166262
 MeshRenderer:
@@ -100901,6 +101888,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1999492540
 MeshRenderer:
@@ -101003,6 +101991,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &1999630347
 MeshRenderer:
@@ -101105,6 +102094,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2005616146
 MeshRenderer:
@@ -101207,6 +102197,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2009030155
 MeshRenderer:
@@ -101309,6 +102300,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2010523075
 MeshRenderer:
@@ -101411,6 +102403,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2013970421
 MeshRenderer:
@@ -101513,6 +102506,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2014513866
 MeshRenderer:
@@ -101615,6 +102609,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2015410009
 MeshRenderer:
@@ -101717,6 +102712,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2016113801
 MeshRenderer:
@@ -101819,6 +102815,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2018754627
 MeshRenderer:
@@ -101921,6 +102918,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2019336290
 MeshRenderer:
@@ -102023,6 +103021,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2019493973
 MeshRenderer:
@@ -102125,6 +103124,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2020069761
 MeshRenderer:
@@ -102227,6 +103227,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2020716999
 MeshRenderer:
@@ -102329,6 +103330,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2023177626
 MeshRenderer:
@@ -102431,6 +103433,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2025127592
 MeshRenderer:
@@ -102533,6 +103536,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2025236066
 MeshRenderer:
@@ -102635,6 +103639,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2028791015
 MeshRenderer:
@@ -102737,6 +103742,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2030906628
 MeshRenderer:
@@ -102839,6 +103845,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2031371298
 MeshRenderer:
@@ -102941,6 +103948,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2033431738
 MeshRenderer:
@@ -103043,6 +104051,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2035657065
 MeshRenderer:
@@ -103145,6 +104154,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2043677377
 MeshRenderer:
@@ -103247,6 +104257,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2044411837
 MeshRenderer:
@@ -103349,6 +104360,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2044694268
 MeshRenderer:
@@ -103451,6 +104463,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2046452925
 MeshRenderer:
@@ -103553,6 +104566,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2046944094
 MeshRenderer:
@@ -103655,6 +104669,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2050086388
 MeshRenderer:
@@ -103757,6 +104772,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2050950131
 MeshRenderer:
@@ -103859,6 +104875,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2051801251
 MeshRenderer:
@@ -103961,6 +104978,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2055128792
 MeshRenderer:
@@ -104063,6 +105081,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2058813765
 MeshRenderer:
@@ -104165,6 +105184,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2060732928
 MeshRenderer:
@@ -104267,6 +105287,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2062453447
 MeshRenderer:
@@ -104369,6 +105390,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2063160832
 MeshRenderer:
@@ -104471,6 +105493,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2065034710
 MeshRenderer:
@@ -104573,6 +105596,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2068831276
 MeshRenderer:
@@ -104675,6 +105699,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2070785550
 MeshRenderer:
@@ -104777,6 +105802,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2071869665
 MeshRenderer:
@@ -104879,6 +105905,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2073915954
 MeshRenderer:
@@ -104981,6 +106008,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2077892255
 MeshRenderer:
@@ -105083,6 +106111,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2077920689
 MeshRenderer:
@@ -105185,6 +106214,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2080219734
 MeshRenderer:
@@ -105287,6 +106317,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2081567678
 MeshRenderer:
@@ -105389,6 +106420,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2082341108
 MeshRenderer:
@@ -105491,6 +106523,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2087724008
 MeshRenderer:
@@ -105593,6 +106626,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2089306865
 MeshRenderer:
@@ -105695,6 +106729,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2090057534
 MeshRenderer:
@@ -105797,6 +106832,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2092873140
 MeshRenderer:
@@ -105899,6 +106935,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2093499601
 MeshRenderer:
@@ -106001,6 +107038,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2095997108
 MeshRenderer:
@@ -106103,6 +107141,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2096442355
 MeshRenderer:
@@ -106205,6 +107244,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2096882826
 MeshRenderer:
@@ -106307,6 +107347,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2098952776
 MeshRenderer:
@@ -106409,6 +107450,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2104746417
 MeshRenderer:
@@ -106511,6 +107553,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2106378177
 MeshRenderer:
@@ -106613,6 +107656,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2110501495
 MeshRenderer:
@@ -106715,6 +107759,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2110695668
 MeshRenderer:
@@ -106817,6 +107862,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2111233071
 MeshRenderer:
@@ -106919,6 +107965,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2113684324
 MeshRenderer:
@@ -107021,6 +108068,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2117469773
 MeshRenderer:
@@ -107123,6 +108171,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2118693110
 MeshRenderer:
@@ -107225,6 +108274,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2121147415
 MeshRenderer:
@@ -107327,6 +108377,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2122279347
 MeshRenderer:
@@ -107429,6 +108480,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2122630398
 MeshRenderer:
@@ -107531,6 +108583,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2122769623
 MeshRenderer:
@@ -107633,6 +108686,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2125372073
 MeshRenderer:
@@ -107735,6 +108789,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2127725028
 MeshRenderer:
@@ -107837,6 +108892,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2128142860
 MeshRenderer:
@@ -107939,6 +108995,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2129357972
 MeshRenderer:
@@ -108041,6 +109098,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2131948028
 MeshRenderer:
@@ -108143,6 +109201,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2138295814
 MeshRenderer:
@@ -108245,6 +109304,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2141521660
 MeshRenderer:
@@ -108347,6 +109407,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2141679727
 MeshRenderer:
@@ -108449,6 +109510,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2143136579
 MeshRenderer:
@@ -108551,6 +109613,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2146914044
 MeshRenderer:
@@ -108653,6 +109716,7 @@ MonoBehaviour:
   maxNeighbors: 8
   neighborDist: 3
   timeHorizon: 5
+  timeHorizonObst: 5
   speed: 1
 --- !u!23 &2147471981
 MeshRenderer:
