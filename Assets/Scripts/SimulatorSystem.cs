@@ -128,6 +128,7 @@ public partial struct SimulatorSystem : ISystem
                 // 静态障碍物的一条边的线段O2-O1
                 float2 obstacleVector = obstacle2.point - obstacle1.point;
                 // s等于：O1到Agent的向量，在O2-O1上的投影，除以O2-O1的长度
+                // s也就是投影长度和线段长度的比值
                 float s = math.dot(-relativePosition1, obstacleVector) / math.lengthsq(obstacleVector);
                 // 注意，因为上一步s多除了一个O2-O1的长度，因此这里的s * obstacleVector
                 // 其实就是Agent在O2-O1上的投影向量。
@@ -151,7 +152,219 @@ public partial struct SimulatorSystem : ISystem
                     }
                     continue;
                 }
+                // s > 1.0说明Agent到O2-O1的垂足在线段外，O2的一侧；
+                // distSq1 <= radiusSq，说明O1在Agent的圆内。
+                else if (s > 1.0f && distSq2 <= radiusSq)
+                {
+                    /* Agent和静态障碍物边的右端点有碰撞 */
+                    // 如果Agent在相邻障碍物obstacles2的内部，否则在外部的话就交给下一个for循环去计算line
+                    if (obstacle2.convex && RVOMath.det(relativePosition2, obstacle2.direction) >= 0.0f)
+                    {
+                        // Agent只能是朝着不会碰撞O2的另一边运动，因此line和原点相交
+                        line.point = new float2(0.0f, 0.0f);
+                        // 方向垂直于Agent到O2的向量
+                        line.direction = math.normalizesafe(new float2(-relativePosition1.y, relativePosition1.x));
+                        orcaLines.Add(line);
+                    }
+                }
+                // s在0到1之间，说明Agent到线段O2-O1的垂足在线段内；
+                // distSqLine <= radiusSq说明线段O2-O1和Agent相交
+                else if (s >= 0.0f && s <= 1.0f && distSqLine <= radiusSq)
+                {
+                    // Agent只能朝背离线段方向移动，因此line和原点相交
+                    line.point = new float2(0.0f, 0.0f);
+                    // line的方向和线段O2-O1方向平行
+                    line.direction = -obstacle1.direction;
+                    orcaLines.Add(line);
+
+                    continue;
+                }
+                
+                /* Agent和线段O2-O1没有碰撞 */
+
+                float2 leftLegDirection, rightLegDirection;
+                
+                // 如果Agent到O2-O1的垂足在线段外，O1的一侧；
+                // 且如果Agent到O2-O1的距离小于半径；
+                if (s < 0.0f && distSqLine <= radiusSq)
+                {
+                    if (!obstacle1.convex)
+                    {
+                        /* 忽略非凸多边形的顶点 */
+                        continue;
+                    }
+                    
+                    // Agent的碰撞只与O1有关
+                    obstacle2 = obstacle1;
+                    
+                    // 这种情况下两条腿都从O1发出，且与Agent的圆外切
+                    
+                    // 其中一条腿的长度（两条腿的长度相等）
+                    float leg1 = math.sqrt(distSq1 - radiusSq);
+                    // 旋转Agent到O1的向量，得到两条腿向量的单位向量
+                    leftLegDirection = new float2(relativePosition1.x * leg1 - relativePosition1.y * agent.radius,
+                        relativePosition1.x * agent.radius + relativePosition1.y * leg1) / distSq1;
+                    rightLegDirection = new float2(relativePosition1.x * leg1 + relativePosition1.y * agent.radius,
+                        -relativePosition1.x * agent.radius + relativePosition1.y * leg1) / distSq1;
+                }
+                // 如果Agent到O2-O1的垂足在线段外，O2的一侧；
+                // 且如果Agent到O2-O1的距离小于半径；
+                else if (s > 1.0f && distSqLine <= radiusSq)
+                {
+                    if (!obstacle2.convex)
+                    {
+                        /* 忽略非凸多边形的顶点 */
+                        continue;
+                    }
+                    
+                    // Agent的碰撞只与O2有关
+                    obstacle1 = obstacle2;
+                    
+                    // 这种情况下两条腿都从O2发出，且与Agent的圆外切
+                    
+                    // 其中一条腿的长度（两条腿的长度相等）
+                    float leg2 = math.sqrt(distSq2 - radiusSq);
+                    // 旋转Agent到O2的向量，得到两条腿向量的单位向量
+                    leftLegDirection = new float2(relativePosition2.x * leg2 - relativePosition2.y * agent.radius,
+                        relativePosition2.x * agent.radius + relativePosition2.y * leg2) / distSq2;
+                    rightLegDirection = new float2(relativePosition2.x * leg2 + relativePosition2.y * agent.radius,
+                        -relativePosition2.x * agent.radius + relativePosition2.y * leg2) / distSq2;
+                }
+                else
+                {
+                    if (obstacle1.convex)
+                    {
+                        float leg1 = math.sqrt(distSq1 - radiusSq);
+                        // 左腿是从O1出发，和Agent的圆外切的射线方向
+                        leftLegDirection = new float2(relativePosition1.x * leg1 - relativePosition1.y * agent.radius,
+                            relativePosition1.x * agent.radius + relativePosition1.y * leg1) / distSq1;
+                    }
+                    else
+                    {
+                        /* Left vertex non-convex; left leg extends cut-off line. */
+                        leftLegDirection = -obstacle1.direction;
+                    }
+
+                    if (obstacle2.convex)
+                    {
+                        float leg2 = math.sqrt(distSq2 - radiusSq);
+                        // 右腿是从O2出发，和Agent的圆外切的射线方向
+                        rightLegDirection = new float2(relativePosition2.x * leg2 + relativePosition2.y * agent.radius,
+                            -relativePosition2.x * agent.radius + relativePosition2.y * leg2) / distSq2;
+                    }
+                    else
+                    {
+                        /* Right vertex non-convex; right leg extends cut-off line. */
+                        rightLegDirection = obstacle1.direction;
+                    }
+                }
+
+                Obstacle leftNeighbor = kdTree.obstacles[obstacle1.prevIndex];
+                
+                bool isLeftLegForeign = false;
+                bool isRightLegForeign = false;
+
+                if (obstacle1.convex && RVOMath.det(leftLegDirection, -leftNeighbor.direction) >= 0.0f)
+                {
+                    /* 如果左腿在障碍物内部，则用临近边的方向当作左腿方向 */
+                    leftLegDirection = -leftNeighbor.direction;
+                    isLeftLegForeign = true;
+                }
+                if (obstacle2.convex && RVOMath.det(rightLegDirection, obstacle2.direction) <= 0.0f)
+                {
+                    /* 如果右腿在障碍物内部，则用临近边的方向当作右腿方向 */
+                    rightLegDirection = obstacle2.direction;
+                    isRightLegForeign = true;
+                }
+                
+                // 左边小圆的圆心O1'
+                float2 leftCutOff = invTimeHorizonObst * (obstacle1.point - agent.position);
+                // 右边小圆的圆心O2'
+                float2 rightCutOff = invTimeHorizonObst * (obstacle2.point - agent.position);
+                // 连接两个圆心的向量O2'-O1'
+                float2 cutOffVector = rightCutOff - leftCutOff;
+                
+                // 左边小圆圆心到Agent速度的向量w1
+                float2 w1 = agent.velocity - leftCutOff;
+                // 右边小圆圆心到Agent速度的向量w2
+                float2 w2 = agent.velocity - rightCutOff;
+                
+                // w1到向量O2'-O1'方向上的投影长度，再比上O2'-O1'的长度；
+                // t就是投影长度和O2'-O1'长度的比值。
+                float t = obstacle1.id == obstacle2.id ? 0.5f : math.dot(w1, cutOffVector) / math.lengthsq(cutOffVector);
+                // w1在左腿上的投影长度
+                float tLeft = math.dot(w1, leftLegDirection);
+                // w2在右腿上的投影长度
+                float tRight = math.dot(w2, rightLegDirection);
+
+                if ((t < 0.0f && tLeft < 0.0f) || (obstacle1.id == obstacle2.id && tLeft < 0.0f && tRight < 0.0f))
+                {
+                    /* 在左边小圆弧上求u */
+                    float2 unitW = math.normalizesafe(w1);
+                    
+                    line.direction = new float2(unitW.y, -unitW.x);
+                    line.point = leftCutOff + agent.radius * invTimeHorizonObst * unitW;
+                    orcaLines.Add(line);
+                    
+                    continue;
+                }
+                else if (t > 1.0f && tRight < 0.0f)
+                {
+                    /* 在右边小圆弧上求u */
+                    float2 unitW = math.normalizesafe(w2);
+                    
+                    line.direction = new float2(unitW.y, -unitW.x);
+                    line.point = rightCutOff + agent.radius * invTimeHorizonObst * unitW;
+                    orcaLines.Add(line);
+                    
+                    continue;
+                }
+                
+                /* 在左腿、右腿或者O2'-O1'里面，离Agent.velocity最近的那个边上求u */
+                
+                float distSqCutoff = (t < 0.0f || t > 1.0f || obstacle1.id == obstacle2.id)
+                    ? float.PositiveInfinity
+                    : math.lengthsq(agent.velocity - (leftCutOff + t * cutOffVector));
+                float distSqLeft = tLeft < 0.0f ? float.PositiveInfinity : math.lengthsq(agent.velocity - (leftCutOff + tLeft * leftLegDirection));
+                float distSqRight = tRight < 0.0f ? float.PositiveInfinity : math.lengthsq(agent.velocity - (rightCutOff + tRight * rightLegDirection));
+                
+                if (distSqCutoff <= distSqLeft && distSqCutoff <= distSqRight)
+                {
+                    /* 在O2'-O1'上求u */
+                    line.direction = -obstacle1.direction;
+                    line.point = leftCutOff + agent.radius * invTimeHorizonObst * new float2(-line.direction.y, line.direction.x);
+                    orcaLines.Add(line);
+
+                    continue;
+                }
+
+                if (distSqLeft <= distSqRight)
+                {
+                    /* 在左腿上求u */
+                    if (isLeftLegForeign)
+                    {
+                        continue;
+                    }
+
+                    line.direction = leftLegDirection;
+                    line.point = leftCutOff + agent.radius * invTimeHorizonObst * new float2(-line.direction.y, line.direction.x);
+                    orcaLines.Add(line);
+
+                    continue;
+                }
+
+                /* 在右腿上求u */
+                if (isRightLegForeign)
+                {
+                    continue;
+                }
+
+                line.direction = -rightLegDirection;
+                line.point = rightCutOff + agent.radius * invTimeHorizonObst * new float2(-line.direction.y, line.direction.x);
+                orcaLines.Add(line);
             }
+            
+            int numObstLines = orcaLines.Length;
             
             // 提前避障时间的倒数
             float invTimeHorizon = 1.0f / agent.timeHorizon;
@@ -248,7 +461,7 @@ public partial struct SimulatorSystem : ISystem
             if (lineFail < orcaLines.Length)
             {
                 // 找不交集的情况下，使用3D线性规划计算
-                LinearProgram3(in orcaLines, agent.weight, 0, lineFail, agent.maxSpeed, ref newVelocity);
+                LinearProgram3(in orcaLines, agent.weight, numObstLines, lineFail, agent.maxSpeed, ref newVelocity);
             }
             
             orcaLines.Dispose();
