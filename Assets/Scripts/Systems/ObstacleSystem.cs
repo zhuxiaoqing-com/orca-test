@@ -20,7 +20,7 @@ public partial struct ObstacleSystem : ISystem
         {
             obstacles = new NativeList<Obstacle>(Allocator.Persistent),
             obstacleTree = new NativeList<ObstacleTreeNode>(Allocator.Persistent),
-            updateObstacleKDTree = false
+            updateObstacleKDTree = true
         });
     }
 
@@ -34,6 +34,7 @@ public partial struct ObstacleSystem : ISystem
             return;
         }
         obstacleCollection.obstacles.Clear();
+        obstacleCollection.obstacleTree.Clear();
         obstacleCollection.updateObstacleKDTree = false;
         
         // 使用引用，简化代码
@@ -116,6 +117,8 @@ public partial struct ObstacleSystem : ISystem
         }
         KDTree.BuildObstacleTreeRecursive(ref obstaclesList, ref obstacleCollection.obstacleTree, in obstaclesIndices);
         obstaclesIndices.Dispose();
+        
+        state.EntityManager.SetComponentData(state.SystemHandle, obstacleCollection);
     }
 
     [BurstCompile]
