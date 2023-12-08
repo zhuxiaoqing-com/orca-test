@@ -17,7 +17,7 @@ public partial struct SimulatorSystem : ISystem
         agentQuery = state.GetEntityQuery(ComponentType.ReadWrite<Agent>());
     }
 
-    [BurstCompile]
+    //[BurstCompile]
     [StructLayout(LayoutKind.Auto)]
     public partial struct MoveJob : IJobEntity
     {
@@ -684,7 +684,7 @@ public partial struct SimulatorSystem : ISystem
         }
     }
 
-    [BurstCompile]
+    //[BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
         SystemHandle obstacleSysHandle = state.WorldUnmanaged.GetExistingUnmanagedSystem<ObstacleSystem>();

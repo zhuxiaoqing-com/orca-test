@@ -24,7 +24,7 @@ public partial struct ObstacleSystem : ISystem
         });
     }
 
-    [BurstCompile]
+    //[BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
         ObstacleCollection obstacleCollection = state.EntityManager.GetComponentData<ObstacleCollection>(state.SystemHandle);
@@ -35,7 +35,6 @@ public partial struct ObstacleSystem : ISystem
         }
         obstacleCollection.obstacles.Clear();
         obstacleCollection.obstacleTree.Clear();
-        obstacleCollection.updateObstacleKDTree = false;
         
         // 使用引用，简化代码
         ref NativeList<Obstacle> obstaclesList = ref obstacleCollection.obstacles;
@@ -46,6 +45,7 @@ public partial struct ObstacleSystem : ISystem
             {
                 continue;
             }
+            obstacleCollection.updateObstacleKDTree = false;
             
             // 当前polygon在obstacleCollection.obstacles列表里的开始索引值
             int obstacleStateIndex = obstaclesList.Length;

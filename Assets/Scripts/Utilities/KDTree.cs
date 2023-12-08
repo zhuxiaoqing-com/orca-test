@@ -461,7 +461,7 @@ public struct KDTree
 
             if (distSqLine < rangeSq)
             {
-                if (distSqLine < 0.0f)
+                if (agentLeftOfLine < 0.0f)
                 {
                     InsertObstacleNeighbor(agent, treeNode.obstacleIndex, rangeSq, ref obstacleNeighbors);
                 }
