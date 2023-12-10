@@ -24,7 +24,7 @@ public partial struct ObstacleSystem : ISystem
         });
     }
 
-    //[BurstCompile]
+    [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
         ObstacleCollection obstacleCollection = state.EntityManager.GetComponentData<ObstacleCollection>(state.SystemHandle);
