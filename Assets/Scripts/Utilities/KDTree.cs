@@ -320,7 +320,7 @@ public struct KDTree
                 else if (j1LeftOfI <= math.EPSILON && j2LeftOfI <= math.EPSILON)
                 {
                     // J1和J2都在线段I1-I2右边
-                    leftObstacles[rightCounter++] = indexJ1;
+                    rightObstacles[rightCounter++] = indexJ1;
                 }
                 else
                 {
